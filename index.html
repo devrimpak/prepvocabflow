@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>PrepVocab — Hazırlık Kelime Kartları</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Özel Stil Dosyası -->
+  <link rel="stylesheet" href="./style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            ink: {
+              950: '#111111',
+              800: '#222220',
+              600: '#575652',
+              400: '#8E8C86',
+            },
+            paper: {
+              50: '#FFFFFF',
+              100: '#F6F5F2',
+              200: '#ECEAE4',
+              300: '#DFDDD5',
+            },
+            accent: {
+              50: '#FFF3ED',
+              100: '#FFE2D4',
+              500: '#FF5500',
+              600: '#E04800',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-paper-100 text-ink-950 min-h-screen flex justify-center antialiased">
+
+  <div class="w-full max-w-[480px] min-h-screen bg-white shadow-[0_0_40px_rgba(17,17,17,0.06)] flex flex-col relative overflow-x-hidden border-x border-paper-300">
+
+    <!-- Üst Başlık -->
+    <header class="px-4 pt-4 pb-3.5 bg-white/95 backdrop-blur-md border-b border-paper-200 sticky top-0 z-30 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-ink-950 text-white flex items-center justify-center font-extrabold text-lg relative shrink-0">
+          P
+          <span class="w-2 h-2 rounded-full bg-accent-500 absolute top-1.5 right-1.5"></span>
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-base font-extrabold tracking-tight leading-none text-ink-950 truncate">PrepVocab</h1>
+          <button id="profile-btn" type="button" title="Kullanıcı profili değiştir" class="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-ink-600 hover:text-accent-500 transition">
+            <i class="fa-solid fa-user text-[9px] text-accent-500"></i>
+            <span id="current-profile-label" class="truncate max-w-[95px]">Kişisel</span>
+            <i class="fa-solid fa-chevron-down text-[8px] opacity-60"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hızlı İstatistik Rozetleri -->
+      <div class="flex items-center gap-1.5 shrink-0">
+        <div class="flex items-center gap-1.5 bg-accent-50 border border-accent-100 px-2.5 py-1.5 rounded-xl text-xs font-bold" title="Bilmediklerim Havuzu">
+          <span class="w-1.5 h-1.5 rounded-full bg-accent-500"></span>
+          <span class="text-ink-600 font-semibold text-[11px]">Havuz:</span>
+          <span class="font-mono text-accent-500" id="header-unknown-count">0</span>
+        </div>
+        <div class="flex items-center gap-1.5 bg-paper-100 border border-paper-200 px-2.5 py-1.5 rounded-xl text-xs font-bold" title="Bilinen Kelimeler">
+          <span class="text-ink-600 font-semibold text-[11px]">Bilinen:</span>
+          <span class="font-mono text-ink-950" id="header-known-count">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Bildirim Toast Mesajı -->
+    <div id="toast-container" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-[440px] pointer-events-none flex flex-col gap-2"></div>
+
+    <!-- ANA İÇERİK ALANI -->
+    <main class="flex-1 flex flex-col pb-24 bg-paper-100/50">
+
+      <!-- =========================================================
+           SEKME 1: ÇALIŞMA EKRANI 
+      ========================================================== -->
+      <section id="view-study" class="flex-1 flex flex-col px-4 pt-3.5">
+
+        <!-- Çalışma Modu Seçici Bar -->
+        <div class="bg-paper-200 p-1 rounded-2xl grid grid-cols-3 gap-1 text-xs font-bold mb-3">
+          <button data-mode="smart" class="mode-btn py-2 px-2 rounded-xl bg-ink-950 text-white shadow-xs transition-all truncate">
+            Karma Tekrar
+          </button>
+          <button data-mode="unknown" class="mode-btn py-2 px-2 rounded-xl text-ink-600 hover:text-ink-950 transition-all truncate">
+            Havuz (<span id="pill-unknown-count" class="font-mono">0</span>)
+          </button>
+          <button data-mode="all" class="mode-btn py-2 px-2 rounded-xl text-ink-600 hover:text-ink-950 transition-all truncate">
+            Tümü (<span id="pill-total-count" class="font-mono">0</span>)
+          </button>
+        </div>
+
+        <!-- Ünite / Grup Filtresi & İlerleme Bilgisi -->
+        <div class="flex items-center justify-between gap-2 mb-3 px-1">
+          <div class="flex items-center gap-1.5 text-xs text-ink-600 bg-white border border-paper-200 px-2.5 py-1.5 rounded-xl min-w-0">
+            <i class="fa-solid fa-layer-group text-accent-500 text-[11px] shrink-0"></i>
+            <select id="study-unit-filter" class="bg-transparent font-bold text-ink-950 focus:outline-none cursor-pointer max-w-[175px] truncate">
+              <option value="ALL">Tüm Listeler</option>
+            </select>
+          </div>
+          <div class="text-[11px] font-mono font-semibold text-ink-600 bg-white border border-paper-200 px-2.5 py-1.5 rounded-xl shrink-0" id="queue-info">
+            Sırada: 0 kart
+          </div>
+        </div>
+
+        <!-- Kart Deste Alanı -->
+        <div class="flex-1 flex flex-col items-center justify-center relative min-h-[375px] my-1">
+
+          <!-- Boş Durum / Tebrik Mesajı -->
+          <div id="empty-deck-state" class="hidden w-full bg-white rounded-3xl p-7 text-center border border-paper-300 shadow-sm animate-pop">
+            <div class="w-14 h-14 rounded-2xl bg-accent-50 border border-accent-100 text-accent-500 flex items-center justify-center mx-auto mb-4 text-xl">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-ink-950 mb-1.5" id="empty-title">Harika İş!</h3>
+            <p class="text-xs text-ink-600 mb-5 leading-relaxed max-w-[280px] mx-auto" id="empty-desc">
+              Bilmediklerim havuzundaki tüm kelimeleri tamamladın.
+            </p>
+            <div class="flex flex-col gap-2.5">
+              <button onclick="switchStudyMode('smart')" class="w-full py-3 px-4 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold text-xs transition">
+                Karma Tekrara Geç
+              </button>
+              <button onclick="switchTab('json')" class="w-full py-2.5 px-4 rounded-xl bg-paper-100 hover:bg-paper-200 text-ink-950 font-bold text-xs transition">
+                + Yeni Kelime Ekle (JSON)
+              </button>
+            </div>
+          </div>
+
+          <!-- Aktif Kart ve Arka Plan Kart Yığını -->
+          <div id="card-stack-wrapper" class="relative w-full h-[385px] sm:h-[405px] max-w-[395px]">
+            <!-- Arkadaki Dekoratif Kart -->
+            <div id="next-card-preview" class="absolute inset-0 bg-white rounded-3xl border border-paper-300 scale-[0.95] translate-y-3 transition-transform duration-300 pointer-events-none"></div>
+
+            <!-- Sürüklenebilir Aktif Kart -->
+            <div id="active-card" class="swipe-card absolute inset-0 w-full h-full perspective-1000 z-10">
+
+              <!-- SAĞA KAYDIRMA DAMGASI (BİLDİM) -->
+              <div id="stamp-known" class="pointer-events-none absolute top-6 left-6 z-30 border-[3px] border-ink-950 text-ink-950 font-extrabold text-base tracking-wider px-3.5 py-1 rounded-xl -rotate-12 opacity-0 transition-opacity duration-75 bg-white shadow-md">
+                BİLDİM ✓
+              </div>
+
+              <!-- SOLA KAYDIRMA DAMGASI (HAVUZA AT) -->
+              <div id="stamp-unknown" class="pointer-events-none absolute top-6 right-6 z-30 border-[3px] border-accent-500 text-accent-500 font-extrabold text-base tracking-wider px-3.5 py-1 rounded-xl rotate-12 opacity-0 transition-opacity duration-75 bg-white shadow-md">
+                HAVUZA AT ↺
+              </div>
+
+              <!-- 3D Dönen İç Konteyner -->
+              <div id="card-inner" class="card-inner rounded-3xl shadow-[0_14px_34px_-10px_rgba(17,17,17,0.12)]">
+
+                <!-- ÖN YÜZ (FRONT - BEYAZ KART) -->
+                <div class="card-face bg-white border-[1.5px] border-paper-300 p-6 flex flex-col justify-between">
+
+                  <!-- Üst Rozetler -->
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                      <span id="card-pos" class="px-2.5 py-1 rounded-lg font-mono text-[11px] font-semibold bg-accent-50 text-accent-500 border border-accent-100">
+                        verb
+                      </span>
+                      <span id="card-unit" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-paper-100 text-ink-600 max-w-[155px] truncate">
+                        RHO1
+                      </span>
+                    </div>
+
+                    <!-- Durum Göstergesi -->
+                    <span id="card-status-pill" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-paper-200 text-ink-950 shrink-0">
+                      Yeni
+                    </span>
+                  </div>
+
+                  <!-- Orta Kelime & Telaffuz Butonu -->
+                  <div class="text-center my-auto px-2">
+                    <h2 id="card-word" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-950 break-words mb-1.5">
+                      nutrition
+                    </h2>
+                    <p id="card-phonetic" class="font-mono text-xs text-ink-400 mb-4 hidden"></p>
+                    <button id="speak-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ink-950 hover:bg-ink-800 text-white font-semibold text-xs transition active:scale-95">
+                      <i class="fa-solid fa-volume-high text-accent-500"></i>
+                      <span>Dinle (US)</span>
+                    </button>
+                  </div>
+
+                  <!-- Alt İpucu -->
+                  <div class="pt-3 border-t border-paper-200 flex items-center justify-between text-[11px] font-semibold">
+                    <span class="text-accent-500">← Bilmiyorum</span>
+                    <span class="text-ink-400 font-medium">Anlam için dokun</span>
+                    <span class="text-ink-950">Biliyorum →</span>
+                  </div>
+                </div>
+
+                <!-- ARKA YÜZ (BACK - MAT KARBON SİYAH & TURUNCU VURGU) -->
+                <div class="card-face card-back bg-ink-950 text-white p-6 flex flex-col justify-between border border-ink-800">
+
+                  <!-- Üst Küçük Başlık -->
+                  <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span id="back-word" class="font-extrabold text-base text-white truncate">nutrition</span>
+                      <span id="back-pos" class="font-mono text-xs text-accent-500 shrink-0">(noun)</span>
+                    </div>
+                    <button id="back-speak-btn" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-accent-500 flex items-center justify-center text-white transition shrink-0">
+                      <i class="fa-solid fa-volume-high text-xs"></i>
+                    </button>
+                  </div>
+
+                  <!-- Orta Türkçe Anlam ve Örnek Cümle -->
+                  <div class="my-auto space-y-3.5 overflow-y-auto max-h-[245px] pr-1">
+                    <div>
+                      <span class="font-mono text-[10px] uppercase tracking-widest text-accent-500 font-semibold block mb-1">Türkçe Anlamı</span>
+                      <p id="card-meaning" class="text-xl sm:text-2xl font-extrabold leading-snug text-white">
+                        beslenme, gıda alımı
+                      </p>
+                    </div>
+
+                    <div id="example-box" class="bg-ink-800 rounded-2xl p-3.5 border-l-[3px] border-accent-500">
+                      <span class="font-mono text-[10px] uppercase tracking-widest text-ink-400 font-semibold block mb-1">Örnek Cümle</span>
+                      <p id="card-example" class="text-sm text-white/95 leading-relaxed">
+                        "Nutrition information is now provided on the back of most food products."
+                      </p>
+                      <p id="card-example-tr" class="text-xs text-white/65 mt-2 pt-2 border-t border-white/10 leading-relaxed">
+                        Beslenme bilgileri artık çoğu gıda ürününün arka yüzünde yer almaktadır.
+                      </p>
+                    </div>
+
+                    <div id="synonyms-box" class="hidden flex items-center flex-wrap gap-1.5 pt-0.5">
+                      <span class="font-mono text-[10px] uppercase text-ink-400 mr-1">Eş Anlam:</span>
+                      <div id="card-synonyms" class="flex flex-wrap gap-1"></div>
+                    </div>
+                  </div>
+
+                  <!-- Alt İpucu -->
+                  <div class="pt-2.5 border-t border-white/10 flex justify-between items-center text-[11px] font-semibold">
+                    <span class="text-accent-500">← Havuza At</span>
+                    <span class="text-white/50 font-normal">Dokun: Ön Yüz</span>
+                    <span class="text-white">Biliyorum →</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alt Aksiyon Butonları -->
+        <div id="action-buttons" class="flex items-center justify-center gap-3.5 pt-2 pb-2">
+          <button id="btn-undo" type="button" aria-label="Geri Al" title="Son hamleyi geri al (Z)" disabled class="w-11 h-11 rounded-full bg-white border border-paper-300 text-ink-600 hover:border-ink-950 hover:text-ink-950 disabled:opacity-35 disabled:pointer-events-none shadow-xs flex items-center justify-center transition-all active:scale-90">
+            <i class="fa-solid fa-arrow-rotate-left text-sm"></i>
+          </button>
+
+          <button id="btn-unknown" type="button" aria-label="Bilmiyorum" class="h-14 px-5 rounded-2xl bg-accent-50 border-2 border-accent-500 text-accent-500 hover:bg-accent-500 hover:text-white shadow-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+            <i class="fa-solid fa-xmark text-lg"></i>
+            <span class="text-xs font-extrabold tracking-wide">Bilmiyorum</span>
+          </button>
+
+          <button id="btn-flip" type="button" aria-label="Kartı Çevir" title="Kartı Çevir" class="w-11 h-11 rounded-full bg-white border border-paper-300 text-ink-950 hover:bg-paper-100 shadow-xs flex items-center justify-center transition-all active:scale-90">
+            <i class="fa-solid fa-repeat text-sm"></i>
+          </button>
+
+          <button id="btn-known" type="button" aria-label="Biliyorum" class="h-14 px-5 rounded-2xl bg-ink-950 border-2 border-ink-950 text-white hover:bg-accent-500 hover:border-accent-500 shadow-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+            <i class="fa-solid fa-check text-lg"></i>
+            <span class="text-xs font-extrabold tracking-wide">Biliyorum</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SEKME 2: KELİMELERİM & İSTATİSTİKLER
+      ========================================================== -->
+      <section id="view-list" class="hidden flex-1 flex flex-col px-4 pt-4">
+
+        <!-- İstatistik Kartları -->
+        <div class="grid grid-cols-3 gap-2.5 mb-4">
+          <div class="bg-white p-3 rounded-2xl border border-paper-300 text-center">
+            <span class="text-[11px] font-semibold text-ink-400 block">Toplam</span>
+            <span id="stat-total" class="font-mono text-xl font-extrabold text-ink-950 mt-0.5 block">0</span>
+          </div>
+          <div class="bg-accent-50 p-3 rounded-2xl border border-accent-100 text-center">
+            <span class="text-[11px] font-semibold text-accent-600 block">Havuzda</span>
+            <span id="stat-unknown" class="font-mono text-xl font-extrabold text-accent-500 mt-0.5 block">0</span>
+          </div>
+          <div class="bg-ink-950 p-3 rounded-2xl border border-ink-950 text-center">
+            <span class="text-[11px] font-semibold text-white/70 block">Bilinen</span>
+            <span id="stat-known" class="font-mono text-xl font-extrabold text-white mt-0.5 block">0</span>
+          </div>
+        </div>
+
+        <!-- Tekli Kelime Ekleme Akordeonu -->
+        <details class="bg-white rounded-2xl border border-paper-300 mb-4 overflow-hidden">
+          <summary class="px-4 py-3 text-xs font-extrabold text-ink-950 cursor-pointer flex items-center justify-between select-none hover:bg-paper-100/60 transition">
+            <span class="flex items-center gap-2">
+              <span class="w-5 h-5 rounded-md bg-accent-500 text-white inline-flex items-center justify-center text-[10px]">
+                <i class="fa-solid fa-plus"></i>
+              </span>
+              Tek Kelime Ekle
+            </span>
+            <i class="fa-solid fa-chevron-down text-[10px] text-ink-400"></i>
+          </summary>
+          <form id="manual-add-form" class="p-4 pt-2 border-t border-paper-200 space-y-2.5">
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" id="m-word" placeholder="İngilizce kelime *" required class="w-full px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500" />
+              <input type="text" id="m-meaning" placeholder="Türkçe anlamı *" required class="w-full px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <select id="m-pos" class="w-full px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500">
+                <option value="noun">noun (isim)</option>
+                <option value="verb">verb (fiil)</option>
+                <option value="adj.">adj. (sıfat)</option>
+                <option value="adv.">adv. (zarf)</option>
+                <option value="phr. v.">phr. v. (kalıp)</option>
+              </select>
+              <input type="text" id="m-unit" placeholder="Liste / Ünite (ör: Week 1)" class="w-full px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500" />
+            </div>
+            <input type="text" id="m-example" placeholder="Örnek İngilizce cümle (isteğe bağlı)" class="w-full px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500" />
+            <input type="text" id="m-example-tr" placeholder="Örnek cümlenin Türkçesi (isteğe bağlı)" class="w-full px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500" />
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold text-xs transition">
+              Listeye Ekle
+            </button>
+          </form>
+        </details>
+
+        <!-- Arama ve Filtre Sekmeleri -->
+        <div class="space-y-2.5 mb-3">
+          <div class="relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-ink-400 text-xs"></i>
+            <input type="text" id="search-input" placeholder="Kelime, anlam veya ünite ara..." class="w-full pl-9 pr-4 py-2.5 rounded-xl bg-white border border-paper-300 text-xs focus:outline-none focus:border-ink-950" />
+          </div>
+
+          <div class="flex gap-1.5">
+            <button data-filter="all" class="list-filter-btn flex-1 py-2 px-2 rounded-xl text-xs font-bold bg-ink-950 text-white transition">Tümü</button>
+            <button data-filter="unknown" class="list-filter-btn flex-1 py-2 px-2 rounded-xl text-xs font-bold bg-white text-ink-600 border border-paper-300 transition">Havuzdakiler</button>
+            <button data-filter="known" class="list-filter-btn flex-1 py-2 px-2 rounded-xl text-xs font-bold bg-white text-ink-600 border border-paper-300 transition">Bilinenler</button>
+          </div>
+        </div>
+
+        <!-- Kelime Listesi Konteyneri -->
+        <div id="word-list-container" class="space-y-2 flex-1 overflow-y-auto pb-4"></div>
+      </section>
+
+      <!-- =========================================================
+           SEKME 3: JSON İÇE / DIŞA AKTARIM (KELİME YÜKLE)
+      ========================================================== -->
+      <section id="view-json" class="hidden flex-1 flex flex-col px-4 pt-4 space-y-4">
+
+        <div class="bg-accent-50 border border-accent-100 rounded-2xl p-4">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="px-2 py-0.5 rounded-md bg-accent-500 text-white font-mono text-[10px] font-bold">ORTAK HAVUZ + KİŞİSEL İLERLEME</span>
+          </div>
+          <h2 class="text-sm font-extrabold text-ink-950 mb-1">Herkes Kendi İlerlemesini Tutar</h2>
+          <p class="text-xs text-ink-600 leading-relaxed">
+            Siteye giren her kişi <code class="font-mono text-ink-950 bg-white px-1 rounded">words.json</code> içindeki ortak kelime paketini otomatik görür; ancak sağa/sola kaydırmalar herkesin <strong>kendi cihazında</strong> ayrı saklanır.
+          </p>
+        </div>
+
+        <!-- Yöntem A: Telefondan .json Dosyası Seç -->
+        <div class="bg-white rounded-2xl p-4 border border-paper-300">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-ink-950 mb-2.5">
+            1. Yöntem: .json Dosyası Seç
+          </h3>
+          <label class="flex flex-col items-center justify-center w-full h-28 border-2 border-dashed border-paper-300 hover:border-accent-500 rounded-2xl cursor-pointer bg-paper-100/70 hover:bg-accent-50/40 transition">
+            <div class="flex flex-col items-center justify-center pt-4 pb-4 text-center px-3">
+              <div class="w-9 h-9 rounded-xl bg-ink-950 text-white flex items-center justify-center mb-2">
+                <i class="fa-solid fa-file-arrow-up text-sm text-accent-500"></i>
+              </div>
+              <p class="text-xs font-bold text-ink-950">Cihazdan <span class="text-accent-500 font-mono">.json</span> dosyası yükle</p>
+              <p class="text-[11px] text-ink-400 mt-0.5">Mevcut ilerlemen korunarak yeni kelimeler eklenir</p>
+            </div>
+            <input id="json-file-input" type="file" accept=".json,application/json" class="hidden" />
+          </label>
+        </div>
+
+        <!-- Yöntem B: JSON Metni Yapıştır -->
+        <div class="bg-white rounded-2xl p-4 border border-paper-300 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-ink-950">
+              2. Yöntem: JSON Yapıştır
+            </h3>
+            <button id="copy-template-btn" type="button" class="text-[11px] font-bold text-accent-500 hover:text-accent-600 flex items-center gap-1">
+              <i class="fa-regular fa-copy"></i> Örnek Şablonu Kopyala
+            </button>
+          </div>
+
+          <textarea id="json-textarea" rows="6" placeholder='[
+  {
+    "word": "inevitable",
+    "pos": "adj.",
+    "meaning": "kaçınılmaz",
+    "unit": "Week 1",
+    "example": "Change is an inevitable part of life.",
+    "exampleTr": "Değişim hayatın kaçınılmaz bir parçasıdır."
+  }
+]' class="w-full p-3 rounded-xl bg-paper-100 border border-paper-300 font-mono text-xs text-ink-950 focus:bg-white focus:outline-none focus:border-accent-500"></textarea>
+
+          <button id="import-json-text-btn" type="button" class="w-full py-3 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-extrabold text-xs transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-plus"></i>
+            <span>JSON Kelimelerini Sisteme Ekle</span>
+          </button>
+        </div>
+
+        <!-- Yedekleme & Senkronizasyon -->
+        <div class="bg-white rounded-2xl p-4 border border-paper-300 space-y-2.5">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-ink-950">
+            Yedekleme & Ortak Liste Senkronizasyonu
+          </h3>
+          <button id="export-json-btn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-ink-950 hover:bg-ink-800 text-white font-bold text-xs transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-download text-accent-500"></i>
+            <span>Tüm Veriyi Yedekle (.json İndir)</span>
+          </button>
+
+          <button id="sync-remote-btn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-paper-100 hover:bg-paper-200 text-ink-950 font-bold text-[11px] transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-rotate text-accent-500"></i>
+            <span>Ortak Listeyi (words.json) Yeniden Eşitle</span>
+          </button>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- ALT GEZİNME ÇUBUĞU (BOTTOM NAVIGATION) -->
+    <nav class="fixed bottom-0 w-full max-w-[480px] bg-white/95 backdrop-blur-md border-t border-paper-200 px-3 py-2 z-30 grid grid-cols-3 gap-1.5">
+      <button data-tab="study" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl bg-ink-950 text-white font-bold transition">
+        <i class="fa-solid fa-clone text-sm mb-0.5 text-accent-500"></i>
+        <span class="text-[11px]">Çalış</span>
+      </button>
+
+      <button data-tab="list" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-ink-600 hover:text-ink-950 font-semibold transition">
+        <i class="fa-solid fa-list-check text-sm mb-0.5"></i>
+        <span class="text-[11px]">Kelimelerim</span>
+      </button>
+
+      <button data-tab="json" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-ink-600 hover:text-ink-950 font-semibold transition">
+        <i class="fa-solid fa-file-code text-sm mb-0.5"></i>
+        <span class="text-[11px]">JSON Ekle</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- Özel Silme Onay Modalı -->
+  <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-ink-950/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xs w-full p-5 shadow-2xl border border-paper-300 animate-pop">
+      <h4 id="modal-title" class="text-base font-extrabold text-ink-950 mb-1.5">Emin misin?</h4>
+      <p id="modal-body" class="text-xs text-ink-600 mb-5 leading-relaxed">Bu işlem geri alınamaz.</p>
+      <div class="flex gap-2">
+        <button id="modal-cancel" class="flex-1 py-2.5 rounded-xl bg-paper-100 hover:bg-paper-200 text-ink-950 text-xs font-bold">Vazgeç</button>
+        <button id="modal-confirm" class="flex-1 py-2.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white text-xs font-bold">Sil</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Çoklu Profil Modalı (Aynı Cihazdan Farklı Kişiler Kullanırsa) -->
+  <div id="profile-modal" class="hidden fixed inset-0 z-50 bg-ink-950/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xs w-full p-5 shadow-2xl border border-paper-300 animate-pop space-y-4">
+      <div class="flex items-center justify-between">
+        <h4 class="text-base font-extrabold text-ink-950">Kullanıcı Profilleri</h4>
+        <button id="profile-modal-close" type="button" class="w-7 h-7 rounded-full bg-paper-100 text-ink-600 hover:text-ink-950 flex items-center justify-center text-xs">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p class="text-[11px] text-ink-600 leading-relaxed">
+        Farklı telefonlardan girenlerin ilerlemesi zaten otomatik ayrıdır. Aynı cihazdan birden fazla kişi çalışıyorsa buradan profil değiştirebilirsiniz:
+      </p>
+      <div id="profile-list" class="space-y-1.5 max-h-40 overflow-y-auto"></div>
+      <form id="new-profile-form" class="flex gap-2 pt-1 border-t border-paper-200">
+        <input type="text" id="new-profile-input" placeholder="Yeni isim (ör: Ahmet)" maxlength="20" required class="flex-1 px-3 py-2 text-xs rounded-xl bg-paper-100 border border-paper-300 focus:bg-white focus:outline-none focus:border-accent-500" />
+        <button type="submit" class="px-3.5 py-2 rounded-xl bg-ink-950 hover:bg-accent-500 text-white text-xs font-bold transition">Ekle</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Ana Uygulama Mantığı -->
+  <script src="./app.js" defer></script>
+</body>
+</html>

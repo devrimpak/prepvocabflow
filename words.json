@@ -1,0 +1,4278 @@
+[
+  {
+    "word": "nutrition",
+    "pos": "noun",
+    "phonetic": "/njuːˈtrɪʃ.ən/",
+    "level": "B1",
+    "meaning": "beslenme, gıda alımı (nutritionist: beslenme uzmanı)",
+    "example": "Nutrition information is now provided on the back of most food products.",
+    "exampleTr": "Beslenme bilgileri artık çoğu gıda ürününün arka yüzünde yer almaktadır.",
+    "synonyms": [
+      "nourishment",
+      "diet",
+      "sustenance"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "work",
+    "pos": "verb",
+    "phonetic": "/wɜːk/",
+    "level": "A2",
+    "meaning": "çalışmak, iş yapmak (work as: olarak çalışmak)",
+    "example": "The whole team is currently working on the project.",
+    "exampleTr": "Tüm ekip şu anda proje üzerinde çalışıyor.",
+    "synonyms": [
+      "labor",
+      "operate",
+      "toil"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "know",
+    "pos": "verb",
+    "phonetic": "/nəʊ/",
+    "level": "A2",
+    "meaning": "bilmek, tanımak (be known for/as: ile tanınmak)",
+    "example": "We know from experience that turning a hobby into a business is not easy.",
+    "exampleTr": "Bir hobiyi işe dönüştürmenin kolay olmadığını deneyimlerden biliyoruz.",
+    "synonyms": [
+      "realize",
+      "recognize",
+      "understand"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "stress",
+    "pos": "noun",
+    "phonetic": "/stres/",
+    "level": "B1",
+    "meaning": "stres, baskı, gerginlik (stressed / stressful)",
+    "example": "He left the job because it was really stressful.",
+    "exampleTr": "Gerçekten çok stresli olduğu için işten ayrıldı.",
+    "synonyms": [
+      "pressure",
+      "tension",
+      "strain"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "worry",
+    "pos": "verb",
+    "phonetic": "/ˈwʌr.i/",
+    "level": "A2",
+    "meaning": "endişelenmek, kaygılanmak (be worried about)",
+    "example": "Doctors are worried about the possible spread of the disease.",
+    "exampleTr": "Doktorlar hastalığın olası yayılımından endişe duyuyor.",
+    "synonyms": [
+      "be anxious",
+      "fret",
+      "concern"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "run a company / business",
+    "pos": "phr. v.",
+    "phonetic": "/rʌn ə ˈbɪz.nɪs/",
+    "level": "B1",
+    "meaning": "şirket veya kendi işini yönetmek, işletmek",
+    "example": "He has good experience in running a business.",
+    "exampleTr": "Bir işletmeyi yönetme konusunda iyi bir deneyime sahip.",
+    "synonyms": [
+      "manage",
+      "operate",
+      "direct"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "look for",
+    "pos": "phr. v.",
+    "phonetic": "/lʊk fɔːr/",
+    "level": "A2",
+    "meaning": "aramak (iş, çözüm vb.)",
+    "example": "After losing hers, she needed to look for another job during the time of recession.",
+    "exampleTr": "İşini kaybettikten sonra durgunluk döneminde başka bir iş araması gerekti.",
+    "synonyms": [
+      "search for",
+      "seek",
+      "hunt for"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "relax",
+    "pos": "verb",
+    "phonetic": "/rɪˈlæks/",
+    "level": "A2",
+    "meaning": "dinlenmek, rahatlamak (relaxation / relaxing / relaxed)",
+    "example": "She finished her lunch and then relaxed in the sun.",
+    "exampleTr": "Öğle yemeğini bitirdi ve ardından güneşte dinlendi.",
+    "synonyms": [
+      "rest",
+      "unwind",
+      "calm down"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "honest",
+    "pos": "adj.",
+    "phonetic": "/ˈɒn.ɪst/",
+    "level": "B1",
+    "meaning": "dürüst, doğru sözlü (zıt: dishonest)",
+    "example": "They were honest, hard-working people.",
+    "exampleTr": "Onlar dürüst ve çalışkan insanlardı.",
+    "synonyms": [
+      "sincere",
+      "truthful",
+      "trustworthy"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "avoid",
+    "pos": "verb",
+    "phonetic": "/əˈvɔɪd/",
+    "level": "B1",
+    "meaning": "kaçınmak, uzak durmak, önlemek",
+    "example": "We must find a way to avoid similar problems in the future.",
+    "exampleTr": "Gelecekte benzer sorunlardan kaçınmanın bir yolunu bulmalıyız.",
+    "synonyms": [
+      "prevent",
+      "evade",
+      "stay away from"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "make eye contact",
+    "pos": "phr. v.",
+    "phonetic": "/meɪk aɪ ˈkɒn.tækt/",
+    "level": "B1",
+    "meaning": "göz teması kurmak (establish eye contact)",
+    "example": "Making eye contact with the listeners helps attract more attention.",
+    "exampleTr": "Dinleyicilerle göz teması kurmak daha fazla dikkat çekmeye yardımcı olur.",
+    "synonyms": [
+      "look someone in the eye"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "use",
+    "pos": "verb",
+    "phonetic": "/juːz/",
+    "level": "A2",
+    "meaning": "kullanmak, yararlanmak (be used as)",
+    "example": "Have you ever used this software before?",
+    "exampleTr": "Bu yazılımı daha önce hiç kullandın mı?",
+    "synonyms": [
+      "utilize",
+      "employ",
+      "apply"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "be aware of",
+    "pos": "adj.",
+    "phonetic": "/biː əˈweər əv/",
+    "level": "B1",
+    "meaning": "farkında olmak, bilincinde olmak (awareness)",
+    "example": "He was well aware of the problem.",
+    "exampleTr": "Sorunun gayet farkındaydı.",
+    "synonyms": [
+      "conscious of",
+      "mindful of",
+      "informed about"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "express",
+    "pos": "verb",
+    "phonetic": "/ɪkˈspres/",
+    "level": "B1",
+    "meaning": "ifade etmek, dile getirmek (facial expression)",
+    "example": "By improving your nonverbal communication, you can express yourself better.",
+    "exampleTr": "Sözsüz iletişiminizi geliştirerek kendinizi daha iyi ifade edebilirsiniz.",
+    "synonyms": [
+      "convey",
+      "communicate",
+      "state"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "communicate",
+    "pos": "verb",
+    "phonetic": "/kəˈmjuː.nɪ.keɪt/",
+    "level": "B1",
+    "meaning": "iletişim kurmak, haberleşmek (communication)",
+    "example": "They successfully communicated with each other in sign language.",
+    "exampleTr": "İşaret diliyle birbirleriyle başarıyla iletişim kurdular.",
+    "synonyms": [
+      "interact",
+      "converse",
+      "connect"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "receive",
+    "pos": "verb",
+    "phonetic": "/rɪˈsiːv/",
+    "level": "B1",
+    "meaning": "almak, teslim almak, karşılamak (receiver)",
+    "example": "She received many messages of support.",
+    "exampleTr": "Birçok destek mesajı aldı.",
+    "synonyms": [
+      "get",
+      "obtain",
+      "accept"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "confuse",
+    "pos": "verb",
+    "phonetic": "/kənˈfjuːz/",
+    "level": "B1",
+    "meaning": "kafasını karıştırmak, şaşırtmak (confusing / confused)",
+    "example": "The instructions were confusing, so everybody got confused.",
+    "exampleTr": "Yönergeler kafa karıştırıcıydı, bu yüzden herkesin kafası karıştı.",
+    "synonyms": [
+      "puzzle",
+      "bewilder",
+      "perplex"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "trust",
+    "pos": "verb",
+    "phonetic": "/trʌst/",
+    "level": "B1",
+    "meaning": "güvenmek, inanmak (zıt: mistrust)",
+    "example": "Talking openly with your team helps to build trust.",
+    "exampleTr": "Ekibinizle açıkça konuşmak güven inşa etmeye yardımcı olur.",
+    "synonyms": [
+      "rely on",
+      "believe in",
+      "have faith in"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "respect",
+    "pos": "verb",
+    "phonetic": "/rɪˈspekt/",
+    "level": "B1",
+    "meaning": "saygı duymak, hürmet etmek (respected)",
+    "example": "She was a much loved and highly respected teacher.",
+    "exampleTr": "Çok sevilen ve son derece saygı duyulan bir öğretmendi.",
+    "synonyms": [
+      "admire",
+      "value",
+      "esteem"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "depend on",
+    "pos": "phr. v.",
+    "phonetic": "/dɪˈpend ɒn/",
+    "level": "B1",
+    "meaning": "bağlı olmak, güvenmek, bel bağlamak",
+    "example": "Nonverbal communication depends on your full focus on the moment-to-moment experience.",
+    "exampleTr": "Sözsüz iletişim, anlık deneyime tam olarak odaklanmanıza bağlıdır.",
+    "synonyms": [
+      "rely on",
+      "count on",
+      "hinge on"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "reflect",
+    "pos": "verb",
+    "phonetic": "/rɪˈflekt/",
+    "level": "B1",
+    "meaning": "yansıtmak, göstermek",
+    "example": "Our newspaper aims to reflect the views of the local community.",
+    "exampleTr": "Gazetemiz yerel halkın görüşlerini yansıtmayı amaçlamaktadır.",
+    "synonyms": [
+      "show",
+      "mirror",
+      "demonstrate"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "dominant",
+    "pos": "adj.",
+    "phonetic": "/ˈdɒm.ɪ.nənt/",
+    "level": "B2",
+    "meaning": "baskın, egemen, hakim (dominate: hükmetmek)",
+    "example": "The firm has achieved a dominant position in the world market.",
+    "exampleTr": "Firma dünya pazarında baskın bir konum elde etti.",
+    "synonyms": [
+      "leading",
+      "controlling",
+      "influential"
+    ],
+    "unit": "RHO1: Work & Stress"
+  },
+  {
+    "word": "edible",
+    "pos": "adj.",
+    "phonetic": "/ˈed.ə.bəl/",
+    "level": "B2",
+    "meaning": "yenilebilir, yenmeye uygun",
+    "example": "This is a plant with edible leaves, so you can eat it.",
+    "exampleTr": "Bu yenilebilir yaprakları olan bir bitkidir, dolayısıyla yiyebilirsiniz.",
+    "synonyms": [
+      "eatable",
+      "consumable",
+      "safe to eat"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "majority",
+    "pos": "noun",
+    "phonetic": "/məˈdʒɒr.ə.ti/",
+    "level": "B1",
+    "meaning": "çoğunluk, büyük kısım",
+    "example": "A majority of the voters support the policy.",
+    "exampleTr": "Seçmenlerin çoğunluğu bu politikayı destekliyor.",
+    "synonyms": [
+      "most",
+      "bulk",
+      "greater part"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "depth",
+    "pos": "noun",
+    "phonetic": "/depθ/",
+    "level": "B1",
+    "meaning": "derinlik (deep: derin)",
+    "example": "The boat sank to a depth of several hundred feet.",
+    "exampleTr": "Tekne birkaç yüz fit derinliğe battı.",
+    "synonyms": [
+      "deepness",
+      "profundity"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "shallow",
+    "pos": "adj.",
+    "phonetic": "/ˈʃæl.əʊ/",
+    "level": "B2",
+    "meaning": "sığ, derin olmayan",
+    "example": "The shallow end of the pool is for children who cannot swim.",
+    "exampleTr": "Havuzun sığ kısmı yüzme bilmeyen çocuklar içindir.",
+    "synonyms": [
+      "superficial",
+      "not deep"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "except",
+    "pos": "prep.",
+    "phonetic": "/ɪkˈsept/",
+    "level": "A2",
+    "meaning": "hariç, dışında (except for)",
+    "example": "Everyone was at the party except for Sally.",
+    "exampleTr": "Sally hariç herkes partideydi.",
+    "synonyms": [
+      "apart from",
+      "excluding",
+      "besides"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "present",
+    "pos": "adj.",
+    "phonetic": "/ˈprez.ənt/",
+    "level": "B1",
+    "meaning": "mevcut, bulunan, var olan (be present in)",
+    "example": "Oxygen and nitrogen are the two important gases that are present in the Earth's atmosphere.",
+    "exampleTr": "Oksijen ve azot, Dünya atmosferinde bulunan iki önemli gazdır.",
+    "synonyms": [
+      "existing",
+      "available",
+      "found"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "main",
+    "pos": "adj.",
+    "phonetic": "/meɪn/",
+    "level": "A2",
+    "meaning": "ana, başlıca, en önemli",
+    "example": "There are three main groups of seaweeds: green, brown, and red.",
+    "exampleTr": "Deniz yosunlarının üç ana grubu vardır: yeşil, kahverengi ve kırmızı.",
+    "synonyms": [
+      "primary",
+      "principal",
+      "chief"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "marine",
+    "pos": "adj.",
+    "phonetic": "/məˈriːn/",
+    "level": "B2",
+    "meaning": "denizle ilgili, denizel",
+    "example": "The red algae contains more marine species than the brown algae.",
+    "exampleTr": "Kırmızı algler, kahverengi alglerden daha fazla deniz türü içerir.",
+    "synonyms": [
+      "oceanic",
+      "sea",
+      "aquatic"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "calm",
+    "pos": "adj.",
+    "phonetic": "/kɑːm/",
+    "level": "B1",
+    "meaning": "sakin, durgun, hareketsiz",
+    "example": "The sea looks much calmer today.",
+    "exampleTr": "Deniz bugün çok daha sakin görünüyor.",
+    "synonyms": [
+      "peaceful",
+      "still",
+      "tranquil"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "contain",
+    "pos": "verb",
+    "phonetic": "/kənˈteɪn/",
+    "level": "B1",
+    "meaning": "içermek, kapsamak, barındırmak",
+    "example": "The red algae contains more marine species than the brown algae.",
+    "exampleTr": "Kırmızı algler kahverengi alglerden daha fazla deniz türü barındırır.",
+    "synonyms": [
+      "include",
+      "hold",
+      "comprise"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "raw",
+    "pos": "adj.",
+    "phonetic": "/rɔː/",
+    "level": "B1",
+    "meaning": "çiğ, pişmemiş, ham",
+    "example": "You can add it raw to your salad.",
+    "exampleTr": "Salatanıza çiğ olarak ekleyebilirsiniz.",
+    "synonyms": [
+      "uncooked",
+      "fresh",
+      "unprocessed"
+    ],
+    "unit": "RHO2: Seaweeds"
+  },
+  {
+    "word": "angle",
+    "pos": "noun",
+    "phonetic": "/ˈæŋ.ɡəl/",
+    "level": "B1",
+    "meaning": "açı, köşe, bakış açısı",
+    "example": "In any triangle, the longest side is opposite the largest angle.",
+    "exampleTr": "Herhangi bir üçgende en uzun kenar en büyük açının karşısındadır.",
+    "synonyms": [
+      "corner",
+      "slant",
+      "perspective"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "connect",
+    "pos": "verb",
+    "phonetic": "/kəˈnekt/",
+    "level": "B1",
+    "meaning": "bağlamak, birleştirmek (connected / connection)",
+    "example": "Can I connect my printer to your computer?",
+    "exampleTr": "Yazıcımı senin bilgisayarına bağlayabilir miyim?",
+    "synonyms": [
+      "link",
+      "join",
+      "attach"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "device",
+    "pos": "noun",
+    "phonetic": "/dɪˈvaɪs/",
+    "level": "B1",
+    "meaning": "cihaz, alet, aygıt",
+    "example": "The boomerang is a simple device, but it relies on complex aerodynamics and physics.",
+    "exampleTr": "Bumerang basit bir alettir ancak karmaşık aerodinamik ve fizik kurallarına dayanır.",
+    "synonyms": [
+      "gadget",
+      "tool",
+      "apparatus"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "difference",
+    "pos": "noun",
+    "phonetic": "/ˈdɪf.ər.əns/",
+    "level": "A2",
+    "meaning": "fark, farklılık (make a difference: fark yaratmak)",
+    "example": "Exercise can make a big difference to your state of health.",
+    "exampleTr": "Egzersiz sağlık durumunuzda büyük bir fark yaratabilir.",
+    "synonyms": [
+      "distinction",
+      "contrast",
+      "variation"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "effect",
+    "pos": "noun",
+    "phonetic": "/ɪˈfekt/",
+    "level": "B1",
+    "meaning": "etki, sonuç, tesir",
+    "example": "I tried taking tablets for the headache but they didn't have any effect.",
+    "exampleTr": "Baş ağrısı için hap almayı denedim ama hiçbir etkisi olmadı.",
+    "synonyms": [
+      "impact",
+      "result",
+      "influence"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "enemy",
+    "pos": "noun",
+    "phonetic": "/ˈen.ə.mi/",
+    "level": "B1",
+    "meaning": "düşman, hasım",
+    "example": "When these former friends quarreled over money, they became enemies.",
+    "exampleTr": "Bu eski arkadaşlar para yüzünden kavga edince düşman oldular.",
+    "synonyms": [
+      "foe",
+      "opponent",
+      "rival"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "face",
+    "pos": "verb",
+    "phonetic": "/feɪs/",
+    "level": "B1",
+    "meaning": "yüzü dönük olmak, bakmak, karşı karşıya kalmak",
+    "example": "Their houses face each other across the street.",
+    "exampleTr": "Evleri sokağın karşılıklı iki yakasında birbirine bakıyor.",
+    "synonyms": [
+      "look onto",
+      "confront",
+      "deal with"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "get away",
+    "pos": "phr. v.",
+    "phonetic": "/ɡet əˈweɪ/",
+    "level": "B1",
+    "meaning": "kaçmak, uzaklaşmak, kurtulmak",
+    "example": "I'll get away from work as soon as I can.",
+    "exampleTr": "İşten mümkün olan en kısa sürede çıkıp uzaklaşacağım.",
+    "synonyms": [
+      "escape",
+      "leave",
+      "flee"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "native",
+    "pos": "noun",
+    "phonetic": "/ˈneɪ.tɪv/",
+    "level": "B1",
+    "meaning": "yerli, bir yerde doğup büyüyen kimse",
+    "example": "The real weapon used by Aborigines, Australian natives, was the killer-stick.",
+    "exampleTr": "Avustralya yerlileri olan Aborjinlerin kullandığı gerçek silah öldürücü sopaydı.",
+    "synonyms": [
+      "local",
+      "inhabitant",
+      "indigenous person"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "return",
+    "pos": "verb",
+    "phonetic": "/rɪˈtɜːn/",
+    "level": "A2",
+    "meaning": "geri dönmek, iade etmek",
+    "example": "He returned to America in the late autumn.",
+    "exampleTr": "Sonbaharın sonlarında Amerika'ya geri döndü.",
+    "synonyms": [
+      "come back",
+      "go back",
+      "revert"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "wild",
+    "pos": "adj.",
+    "phonetic": "/waɪld/",
+    "level": "B1",
+    "meaning": "vahşi, yabani, kontrolsüz",
+    "example": "We picked some wild strawberries in the forest.",
+    "exampleTr": "Ormanda biraz yabani çilek topladık.",
+    "synonyms": [
+      "untamed",
+      "natural",
+      "fierce"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "content",
+    "pos": "noun",
+    "phonetic": "/ˈkɒn.tent/",
+    "level": "B1",
+    "meaning": "içerik, muhteva",
+    "example": "She hadn't read the letter and so didn't know about its contents.",
+    "exampleTr": "Mektubu okumamıştı ve bu yüzden içeriğini bilmiyordu.",
+    "synonyms": [
+      "subject matter",
+      "substance",
+      "material"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "reliable",
+    "pos": "adj.",
+    "phonetic": "/rɪˈlaɪ.ə.bəl/",
+    "level": "B1",
+    "meaning": "güvenilir, sağlam (zıt: unreliable)",
+    "example": "She is a reliable friend who is always there when you need help.",
+    "exampleTr": "Yardıma ihtiyacınız olduğunda her zaman yanınızda olan güvenilir bir arkadaştır.",
+    "synonyms": [
+      "dependable",
+      "trustworthy",
+      "consistent"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "violence",
+    "pos": "noun",
+    "phonetic": "/ˈvaɪə.ləns/",
+    "level": "B1",
+    "meaning": "şiddet (violent: şiddetli, kaba kuvvet içeren)",
+    "example": "Police do not think this killing was a random act of violence.",
+    "exampleTr": "Polis bu cinayetin rastgele bir şiddet eylemi olduğunu düşünmüyor.",
+    "synonyms": [
+      "brutality",
+      "aggression",
+      "force"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "addiction",
+    "pos": "noun",
+    "phonetic": "/əˈdɪk.ʃən/",
+    "level": "B2",
+    "meaning": "bağımlılık (be addicted to / addict / addictive)",
+    "example": "He is now fighting his addiction to alcohol.",
+    "exampleTr": "Şu anda alkol bağımlılığıyla mücadele ediyor.",
+    "synonyms": [
+      "dependency",
+      "obsession",
+      "craving"
+    ],
+    "unit": "RHO3: Boomerang & Screens"
+  },
+  {
+    "word": "inspirational",
+    "pos": "adj.",
+    "phonetic": "/ˌɪn.spɪˈreɪ.ʃən.əl/",
+    "level": "B2",
+    "meaning": "ilham verici (inspire / inspiring)",
+    "example": "Some of the world's most creative new companies have been built by inspirational young people.",
+    "exampleTr": "Dünyanın en yaratıcı yeni şirketlerinden bazıları ilham verici gençler tarafından kuruldu.",
+    "synonyms": [
+      "inspiring",
+      "motivating",
+      "encouraging"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "allow",
+    "pos": "verb",
+    "phonetic": "/əˈlaʊ/",
+    "level": "B1",
+    "meaning": "izin vermek, olanak tanımak (allow sb to do sth)",
+    "example": "His parents won't allow him to stay out late.",
+    "exampleTr": "Ailesi geç saatlere kadar dışarıda kalmasına izin vermiyor.",
+    "synonyms": [
+      "permit",
+      "let",
+      "authorize"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "fail",
+    "pos": "verb",
+    "phonetic": "/feɪl/",
+    "level": "B1",
+    "meaning": "başarısız olmak, kalmak (zıt: pass / succeed; failure: başarısızlık)",
+    "example": "The success or failure of the plan depends on your motivation.",
+    "exampleTr": "Planın başarısı veya başarısızlığı sizin motivasyonunuza bağlıdır.",
+    "synonyms": [
+      "be unsuccessful",
+      "fall short",
+      "flunk"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "reach",
+    "pos": "verb",
+    "phonetic": "/riːtʃ/",
+    "level": "B1",
+    "meaning": "ulaşmak, erişmek (reach one's full potential)",
+    "example": "Learning from failures helps you reach your full potential.",
+    "exampleTr": "Başarısızlıklardan ders çıkarmak tam potansiyelinize ulaşmanıza yardımcı olur.",
+    "synonyms": [
+      "achieve",
+      "attain",
+      "arrive at"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "encourage",
+    "pos": "verb",
+    "phonetic": "/ɪnˈkʌr.ɪdʒ/",
+    "level": "B1",
+    "meaning": "cesaretlendirmek, teşvik etmek (zıt: discourage)",
+    "example": "Learners can feel very discouraged by low grades and stop trying.",
+    "exampleTr": "Öğrenciler düşük notlar yüzünden cesaretlerini kaybedip denemeyi bırakabilirler.",
+    "synonyms": [
+      "motivate",
+      "support",
+      "inspire"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "pollution",
+    "pos": "noun",
+    "phonetic": "/pəˈluː.ʃən/",
+    "level": "B1",
+    "meaning": "kirlilik, çevre kirliliği (pollute: kirletmek)",
+    "example": "The government started a campaign to reduce atmospheric pollution.",
+    "exampleTr": "Hükümet atmosferik kirliliği azaltmak için bir kampanya başlattı.",
+    "synonyms": [
+      "contamination",
+      "toxicity",
+      "impurity"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "tradition",
+    "pos": "noun",
+    "phonetic": "/trəˈdɪʃ.ən/",
+    "level": "B1",
+    "meaning": "gelenek, görenek (traditional: geleneksel)",
+    "example": "Giving out sweets to children during Halloween is a tradition in the United States.",
+    "exampleTr": "Cadılar Bayramı'nda çocuklara şeker dağıtmak Amerika Birleşik Devletleri'nde bir gelenektir.",
+    "synonyms": [
+      "custom",
+      "heritage",
+      "practice"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "add",
+    "pos": "verb",
+    "phonetic": "/æd/",
+    "level": "A2",
+    "meaning": "eklemek, ilave etmek",
+    "example": "Do you want to add your name to the list?",
+    "exampleTr": "Adını listeye eklemek ister misin?",
+    "synonyms": [
+      "include",
+      "append",
+      "attach"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "choose",
+    "pos": "verb",
+    "phonetic": "/tʃuːz/",
+    "level": "A2",
+    "meaning": "seçmek, tercih etmek",
+    "example": "If they can't remember, they choose typical Mexican food.",
+    "exampleTr": "Hatırlayamazlarsa tipik Meksika yemeklerini seçerler.",
+    "synonyms": [
+      "select",
+      "pick",
+      "opt for"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "share",
+    "pos": "verb",
+    "phonetic": "/ʃeər/",
+    "level": "A2",
+    "meaning": "paylaşmak, bölüşmek",
+    "example": "According to the tradition, he or she will come to their house to share the dinner with them.",
+    "exampleTr": "Geleneğe göre o gece evlerine gelip akşam yemeğini onlarla paylaşacaktır.",
+    "synonyms": [
+      "divide",
+      "split",
+      "participate in"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "guide",
+    "pos": "verb",
+    "phonetic": "/ɡaɪd/",
+    "level": "B1",
+    "meaning": "yol göstermek, rehberlik etmek",
+    "example": "To guide the person, they light some candles and make a path of flowers.",
+    "exampleTr": "Kişiye yol göstermek için birkaç mum yakar ve çiçeklerden bir yol yaparlar.",
+    "synonyms": [
+      "lead",
+      "direct",
+      "steer"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "greet",
+    "pos": "verb",
+    "phonetic": "/ɡriːt/",
+    "level": "B1",
+    "meaning": "selamlamak, karşılamak",
+    "example": "That night, people also go to the graveyards to greet and visit their loved ones.",
+    "exampleTr": "O gece insanlar sevdiklerini selamlamak ve ziyaret etmek için mezarlıklara da giderler.",
+    "synonyms": [
+      "welcome",
+      "salute",
+      "hail"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "unique",
+    "pos": "adj.",
+    "phonetic": "/juːˈniːk/",
+    "level": "B2",
+    "meaning": "eşsiz, benzersiz, tek",
+    "example": "Each person's genetic code (DNA) is unique.",
+    "exampleTr": "Her insanın genetik kodu (DNA'sı) benzersizdir.",
+    "synonyms": [
+      "one-of-a-kind",
+      "distinctive",
+      "unmatched"
+    ],
+    "unit": "RHO4: Young Starters & Mexico"
+  },
+  {
+    "word": "remain",
+    "pos": "verb",
+    "phonetic": "/rɪˈmeɪn/",
+    "level": "B1",
+    "meaning": "kalmak, aynı durumda sürmek (remaining: geri kalan)",
+    "example": "As the kids remained silent, the class was very quiet.",
+    "exampleTr": "Çocuklar sessiz kaldığı için sınıf çok sakindi.",
+    "synonyms": [
+      "stay",
+      "continue",
+      "persist"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "pass",
+    "pos": "verb",
+    "phonetic": "/pɑːs/",
+    "level": "A2",
+    "meaning": "geçmek, ilerlemek, katetmek",
+    "example": "He passed along the corridor to a small room at the back of the building.",
+    "exampleTr": "Koridor boyunca ilerleyerek binanın arkasındaki küçük bir odaya geçti.",
+    "synonyms": [
+      "go past",
+      "move",
+      "proceed"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "shape",
+    "pos": "noun",
+    "phonetic": "/ʃeɪp/",
+    "level": "A2",
+    "meaning": "şekil, biçim (shaped: şekilli)",
+    "example": "A comet travels around the sun in an oval-shaped path.",
+    "exampleTr": "Bir kuyruklu yıldız güneşin etrafında oval şekilli bir yörüngede hareket eder.",
+    "synonyms": [
+      "form",
+      "figure",
+      "outline"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "vary",
+    "pos": "verb",
+    "phonetic": "/ˈveə.ri/",
+    "level": "B2",
+    "meaning": "çeşitlilik göstermek, değişmek",
+    "example": "Test scores vary from school to school.",
+    "exampleTr": "Sınav puanları okuldan okula değişiklik gösterir.",
+    "synonyms": [
+      "differ",
+      "fluctuate",
+      "change"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "increase",
+    "pos": "verb",
+    "phonetic": "/ɪnˈkriːs/",
+    "level": "B1",
+    "meaning": "artmak, çoğalmak, artırmak",
+    "example": "The velocity of a comet increases when it is near the sun.",
+    "exampleTr": "Bir kuyruklu yıldızın hızı güneşe yaklaştığında artar.",
+    "synonyms": [
+      "rise",
+      "grow",
+      "escalate"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "decrease",
+    "pos": "verb",
+    "phonetic": "/dɪˈkriːs/",
+    "level": "B1",
+    "meaning": "azalmak, düşmek, azaltmak",
+    "example": "The country's total imports decreased by 6% in 2009.",
+    "exampleTr": "Ülkenin toplam ithalatı 2009 yılında %6 azaldı.",
+    "synonyms": [
+      "decline",
+      "drop",
+      "diminish"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "disappear",
+    "pos": "verb",
+    "phonetic": "/ˌdɪs.əˈpɪər/",
+    "level": "B1",
+    "meaning": "gözden kaybolmak, yok olmak",
+    "example": "These flowers are disappearing from our fields and woods.",
+    "exampleTr": "Bu çiçekler tarlalarımızdan ve ormanlarımızdan yok oluyor.",
+    "synonyms": [
+      "vanish",
+      "fade away",
+      "cease to exist"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "visible",
+    "pos": "adj.",
+    "phonetic": "/ˈvɪz.ə.bəl/",
+    "level": "B2",
+    "meaning": "görünür, görülebilir (zıt: invisible)",
+    "example": "A comet is only visible when it is near the sun.",
+    "exampleTr": "Bir kuyruklu yıldız yalnızca güneşe yakın olduğunda görünür.",
+    "synonyms": [
+      "observable",
+      "perceptible",
+      "clear"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "exist",
+    "pos": "verb",
+    "phonetic": "/ɪɡˈzɪst/",
+    "level": "B1",
+    "meaning": "var olmak, mevcut olmak",
+    "example": "In the end it disappears completely; that is, it doesn't exist anymore.",
+    "exampleTr": "Sonunda tamamen kaybolur; yani artık var olmaz.",
+    "synonyms": [
+      "be",
+      "live",
+      "survive"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "crash",
+    "pos": "verb",
+    "phonetic": "/kræʃ/",
+    "level": "B1",
+    "meaning": "çarpmak, kaza yapmak (crash into)",
+    "example": "While driving, he fell asleep and crashed into a tree.",
+    "exampleTr": "Araba kullanırken uyuyakaldı ve bir ağaca çarptı.",
+    "synonyms": [
+      "collide",
+      "smash",
+      "slam into"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "hit",
+    "pos": "verb",
+    "phonetic": "/hɪt/",
+    "level": "A2",
+    "meaning": "vurmak, çarpmak",
+    "example": "Some small asteroids hit the Earth.",
+    "exampleTr": "Bazı küçük asteroitler Dünya'ya çarpar.",
+    "synonyms": [
+      "strike",
+      "impact",
+      "knock"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "subject",
+    "pos": "noun",
+    "phonetic": "/ˈsʌb.dʒekt/",
+    "level": "A2",
+    "meaning": "konu, ders, mesele",
+    "example": "Astronomy is one of physics' most fascinating subjects.",
+    "exampleTr": "Astronomi fiziğin en büyüleyici konularından biridir.",
+    "synonyms": [
+      "topic",
+      "field",
+      "discipline"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "solar",
+    "pos": "adj.",
+    "phonetic": "/ˈsəʊ.lər/",
+    "level": "B1",
+    "meaning": "güneşle ilgili, güneş enerjili",
+    "example": "Our solar system consists of the sun, planets, an asteroid belt, and comets.",
+    "exampleTr": "Güneş sistemimiz güneş, gezegenler, asteroit kuşağı ve kuyruklu yıldızlardan oluşur.",
+    "synonyms": [
+      "sun-powered",
+      "celestial"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "explain",
+    "pos": "verb",
+    "phonetic": "/ɪkˈspleɪn/",
+    "level": "A2",
+    "meaning": "açıklamak, izah etmek (explanation: açıklama)",
+    "example": "Astronomy also tries to explain the formation of the universe.",
+    "exampleTr": "Astronomi ayrıca evrenin oluşumunu açıklamaya çalışır.",
+    "synonyms": [
+      "clarify",
+      "describe",
+      "account for"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "formation",
+    "pos": "noun",
+    "phonetic": "/fɔːˈmeɪ.ʃən/",
+    "level": "B2",
+    "meaning": "oluşum, meydana gelme, yapı",
+    "example": "Astronomy also tries to explain the formation of the universe.",
+    "exampleTr": "Astronomi ayrıca evrenin oluşumunu açıklamaya çalışır.",
+    "synonyms": [
+      "creation",
+      "development",
+      "structure"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "dense",
+    "pos": "adj.",
+    "phonetic": "/dens/",
+    "level": "B2",
+    "meaning": "yoğun, sık",
+    "example": "Because the fog was so dense, we couldn't see the road ahead of us.",
+    "exampleTr": "Sis o kadar yoğundu ki önümüzdeki yolu göremedik.",
+    "synonyms": [
+      "thick",
+      "compact",
+      "concentrated"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "cause",
+    "pos": "verb",
+    "phonetic": "/kɔːz/",
+    "level": "B1",
+    "meaning": "sebep olmak, yol açmak",
+    "example": "The storm caused widespread damage.",
+    "exampleTr": "Fırtına geniş çaplı hasara yol açtı.",
+    "synonyms": [
+      "lead to",
+      "trigger",
+      "bring about"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "explode",
+    "pos": "verb",
+    "phonetic": "/ɪkˈspləʊd/",
+    "level": "B1",
+    "meaning": "patlamak, patlatmak (explosion: patlama)",
+    "example": "Something unknown caused the universe to explode 15 billion years ago.",
+    "exampleTr": "Bilinmeyen bir şey 15 milyar yıl önce evrenin patlamasına neden oldu.",
+    "synonyms": [
+      "blow up",
+      "burst",
+      "detonate"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "create",
+    "pos": "verb",
+    "phonetic": "/kriˈeɪt/",
+    "level": "B1",
+    "meaning": "yaratmak, oluşturmak, meydana getirmek (creation)",
+    "example": "The government is to provide more money for job creation.",
+    "exampleTr": "Hükümet istihdam yaratmak için daha fazla kaynak sağlayacak.",
+    "synonyms": [
+      "produce",
+      "generate",
+      "invent"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "expand",
+    "pos": "verb",
+    "phonetic": "/ɪkˈspænd/",
+    "level": "B2",
+    "meaning": "genişlemek, büyümek, genleşmek",
+    "example": "The universe became very hot because of the explosion and it began to expand.",
+    "exampleTr": "Patlama nedeniyle evren çok ısındı ve genişlemeye başladı.",
+    "synonyms": [
+      "enlarge",
+      "grow",
+      "swell"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "make up",
+    "pos": "phr. v.",
+    "phonetic": "/meɪk ʌp/",
+    "level": "B1",
+    "meaning": "oluşturmak, meydana getirmek, teşkil etmek",
+    "example": "These atoms made up the stars and the galaxies.",
+    "exampleTr": "Bu atomlar yıldızları ve galaksileri oluşturdu.",
+    "synonyms": [
+      "form",
+      "compose",
+      "constitute"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "collapse",
+    "pos": "verb",
+    "phonetic": "/kəˈlæps/",
+    "level": "B2",
+    "meaning": "çökmek, yıkılmak, içine göçmek",
+    "example": "The universe may turn around and collapse in another big explosion.",
+    "exampleTr": "Evren tersine dönüp başka bir büyük patlamayla içine çökebilir.",
+    "synonyms": [
+      "cave in",
+      "fall down",
+      "crumple"
+    ],
+    "unit": "RHO6: Comets & Universe"
+  },
+  {
+    "word": "suffer",
+    "pos": "verb",
+    "phonetic": "/ˈsʌf.ər/",
+    "level": "B1",
+    "meaning": "acı çekmek, muzdarip olmak (suffer from)",
+    "example": "Every year, millions of people suffer from foodborne illnesses.",
+    "exampleTr": "Her yıl milyonlarca insan gıda kaynaklı hastalıklardan muzdarip olmaktadır.",
+    "synonyms": [
+      "endure",
+      "experience pain",
+      "be afflicted"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "safety",
+    "pos": "noun",
+    "phonetic": "/ˈseɪf.ti/",
+    "level": "B1",
+    "meaning": "güvenlik, emniyet",
+    "example": "Knowing the basics of food safety facts helps prevent illnesses.",
+    "exampleTr": "Gıda güvenliği gerçeklerinin temellerini bilmek hastalıkları önlemeye yardımcı olur.",
+    "synonyms": [
+      "security",
+      "protection",
+      "well-being"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "illness",
+    "pos": "noun",
+    "phonetic": "/ˈɪl.nəs/",
+    "level": "B1",
+    "meaning": "hastalık, rahatsızlık",
+    "example": "These people do not even know it was food that caused their illness.",
+    "exampleTr": "Bu insanlar hastalıklarına yiyeceklerin sebep olduğunu bile bilmiyorlar.",
+    "synonyms": [
+      "disease",
+      "sickness",
+      "ailment"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "victim",
+    "pos": "noun",
+    "phonetic": "/ˈvɪk.tɪm/",
+    "level": "B1",
+    "meaning": "kurban, mağdur, kazazede",
+    "example": "Food safety knowledge helps you not to become victims of foodborne illnesses.",
+    "exampleTr": "Gıda güvenliği bilgisi, gıda kaynaklı hastalıkların kurbanı olmamanıza yardımcı olur.",
+    "synonyms": [
+      "casualty",
+      "sufferer",
+      "prey"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "level",
+    "pos": "noun",
+    "phonetic": "/ˈlev.əl/",
+    "level": "B1",
+    "meaning": "seviye, düzey, oran",
+    "example": "Her blood pressure has returned to its normal level after she rested for 10 minutes.",
+    "exampleTr": "10 dakika dinlendikten sonra tansiyonu normal seviyesine döndü.",
+    "synonyms": [
+      "degree",
+      "standard",
+      "amount"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "rapidly",
+    "pos": "adv.",
+    "phonetic": "/ˈræp.ɪd.li/",
+    "level": "B2",
+    "meaning": "hızla, süratle, çabucak",
+    "example": "The human population is growing rapidly.",
+    "exampleTr": "İnsan nüfusu hızla artmaktadır.",
+    "synonyms": [
+      "quickly",
+      "fast",
+      "swiftly"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "harmful",
+    "pos": "adj.",
+    "phonetic": "/ˈhɑːm.fəl/",
+    "level": "B1",
+    "meaning": "zararlı (be harmful to)",
+    "example": "Most human activities are harmful to the environment.",
+    "exampleTr": "İnsan faaliyetlerinin çoğu çevreye zararlıdır.",
+    "synonyms": [
+      "damaging",
+      "injurious",
+      "detrimental"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "consume",
+    "pos": "verb",
+    "phonetic": "/kənˈsjuːm/",
+    "level": "B2",
+    "meaning": "tüketmek, yemek, içmek, kullanmak",
+    "example": "Do not forget to wash fresh fruits and vegetables well under running water before you consume them.",
+    "exampleTr": "Taze meyve ve sebzeleri tüketmeden önce akan suyun altında iyice yıkamayı unutmayın.",
+    "synonyms": [
+      "eat",
+      "drink",
+      "use up"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "multiply",
+    "pos": "verb",
+    "phonetic": "/ˈmʌl.tɪ.plaɪ/",
+    "level": "B2",
+    "meaning": "çoğalmak, üremek, artmak, çarpmak",
+    "example": "The Salmonella bacteria begin to multiply rapidly at room temperature.",
+    "exampleTr": "Salmonella bakterileri oda sıcaklığında hızla çoğalmaya başlar.",
+    "synonyms": [
+      "reproduce",
+      "proliferate",
+      "increase"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "destroy",
+    "pos": "verb",
+    "phonetic": "/dɪˈstrɔɪ/",
+    "level": "B1",
+    "meaning": "yok etmek, tahrip etmek, imha etmek",
+    "example": "The school was completely destroyed by fire.",
+    "exampleTr": "Okul yangında tamamen yok oldu.",
+    "synonyms": [
+      "demolish",
+      "ruin",
+      "wipe out"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "consequence",
+    "pos": "noun",
+    "phonetic": "/ˈkɒn.sɪ.kwəns/",
+    "level": "B2",
+    "meaning": "sonuç, netice",
+    "example": "We should consider the long-term consequences before deciding.",
+    "exampleTr": "Karar vermeden önce uzun vadeli sonuçları göz önünde bulundurmalıyız.",
+    "synonyms": [
+      "result",
+      "outcome",
+      "effect"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "nutrient",
+    "pos": "noun",
+    "phonetic": "/ˈnjuː.tri.ənt/",
+    "level": "B2",
+    "meaning": "besin maddesi, gıda öğesi",
+    "example": "Fish is a source of many nutrients, such as protein, vitamins and minerals.",
+    "exampleTr": "Balık; protein, vitamin ve mineral gibi birçok besin maddesinin kaynağıdır.",
+    "synonyms": [
+      "nourishment",
+      "vital substance"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "absorb",
+    "pos": "verb",
+    "phonetic": "/əbˈzɔːb/",
+    "level": "B2",
+    "meaning": "emmek, soğurmak, içine çekmek",
+    "example": "This drug is quickly absorbed into the bloodstream.",
+    "exampleTr": "Bu ilaç kan dolaşımına hızla emilir.",
+    "synonyms": [
+      "soak up",
+      "take in",
+      "assimilate"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "function",
+    "pos": "noun",
+    "phonetic": "/ˈfʌŋk.ʃən/",
+    "level": "B1",
+    "meaning": "işlev, görev, fonksiyon",
+    "example": "There are more than 40 nutrients with specific functions.",
+    "exampleTr": "Belirli işlevlere sahip 40'tan fazla besin maddesi vardır.",
+    "synonyms": [
+      "role",
+      "purpose",
+      "job"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "source",
+    "pos": "noun",
+    "phonetic": "/sɔːs/",
+    "level": "B1",
+    "meaning": "kaynak, köken",
+    "example": "Carbohydrates are the body's main source of energy.",
+    "exampleTr": "Karbonhidratlar vücudun ana enerji kaynağıdır.",
+    "synonyms": [
+      "origin",
+      "supply",
+      "root"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "effectively",
+    "pos": "adv.",
+    "phonetic": "/ɪˈfek.tɪv.li/",
+    "level": "B1",
+    "meaning": "etkili bir şekilde, verimli biçimde (effective: etkili)",
+    "example": "Children have to learn to communicate effectively.",
+    "exampleTr": "Çocuklar etkili bir şekilde iletişim kurmayı öğrenmek zorundadır.",
+    "synonyms": [
+      "efficiently",
+      "successfully",
+      "productively"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "properly",
+    "pos": "adv.",
+    "phonetic": "/ˈprɒp.əl.i/",
+    "level": "B1",
+    "meaning": "düzgün bir şekilde, uygun biçimde, doğruca",
+    "example": "The brain can't work properly without carbohydrates.",
+    "exampleTr": "Beyin karbonhidratlar olmadan düzgün çalışamaz.",
+    "synonyms": [
+      "correctly",
+      "appropriately",
+      "suitably"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "totally",
+    "pos": "adv.",
+    "phonetic": "/ˈtəʊ.təl.i/",
+    "level": "B1",
+    "meaning": "tamamen, bütünüyle, büsbütün",
+    "example": "Many people think that fats are totally bad for you, but the body actually needs them.",
+    "exampleTr": "Birçok insan yağların tamamen zararlı olduğunu düşünür ama vücudun aslında onlara ihtiyacı vardır.",
+    "synonyms": [
+      "completely",
+      "entirely",
+      "absolutely"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "actually",
+    "pos": "adv.",
+    "phonetic": "/ˈæk.tʃu.ə.li/",
+    "level": "A2",
+    "meaning": "aslında, gerçekte, hakikaten",
+    "example": "I didn't actually see her — I just heard her voice.",
+    "exampleTr": "Onu aslında görmedim — sadece sesini duydum.",
+    "synonyms": [
+      "in fact",
+      "really",
+      "truly"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "transport",
+    "pos": "verb",
+    "phonetic": "/trænˈspɔːt/",
+    "level": "B1",
+    "meaning": "taşımak, nakletmek",
+    "example": "Hundreds of buses transported people out of the city before the storm.",
+    "exampleTr": "Fırtınadan önce yüzlerce otobüs insanları şehir dışına taşıdı.",
+    "synonyms": [
+      "carry",
+      "convey",
+      "move"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "require",
+    "pos": "verb",
+    "phonetic": "/rɪˈkwaɪər/",
+    "level": "B1",
+    "meaning": "gerektirmek, ihtiyaç duymak",
+    "example": "Three patients required operations.",
+    "exampleTr": "Üç hastanın ameliyat olması gerekti.",
+    "synonyms": [
+      "need",
+      "demand",
+      "necessitate"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "plentiful",
+    "pos": "adj.",
+    "phonetic": "/ˈplen.tɪ.fəl/",
+    "level": "B2",
+    "meaning": "bol, bereketli, çok sayıda",
+    "example": "Strawberries are plentiful in the summer.",
+    "exampleTr": "Yaz aylarında çilek boldur.",
+    "synonyms": [
+      "abundant",
+      "ample",
+      "copious"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "repair",
+    "pos": "verb",
+    "phonetic": "/rɪˈpeər/",
+    "level": "B1",
+    "meaning": "onarmak, tamir etmek, iyileştirmek",
+    "example": "Protein builds and repairs the body cells.",
+    "exampleTr": "Protein vücut hücrelerini inşa eder ve onarır.",
+    "synonyms": [
+      "fix",
+      "mend",
+      "restore"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "essential",
+    "pos": "adj.",
+    "phonetic": "/ɪˈsen.ʃəl/",
+    "level": "B1",
+    "meaning": "gerekli, temel, vazgeçilmez (be essential for)",
+    "example": "Protein builds and repairs body cells, and it is also essential for growth.",
+    "exampleTr": "Protein vücut hücrelerini inşa edip onarır ve büyüme için de vazgeçilmezdir.",
+    "synonyms": [
+      "vital",
+      "crucial",
+      "necessary"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "process",
+    "pos": "noun",
+    "phonetic": "/ˈprəʊ.ses/",
+    "level": "B1",
+    "meaning": "süreç, işlem, aşama",
+    "example": "Learning process takes time.",
+    "exampleTr": "Öğrenme süreci zaman alır.",
+    "synonyms": [
+      "procedure",
+      "course",
+      "progression"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "regulate",
+    "pos": "verb",
+    "phonetic": "/ˈreɡ.jə.leɪt/",
+    "level": "B2",
+    "meaning": "düzenlemek, ayarlamak, kontrol etmek",
+    "example": "The body needs vitamins in small amounts to regulate internal chemical processes.",
+    "exampleTr": "Vücut iç kimyasal süreçleri düzenlemek için az miktarda vitamine ihtiyaç duyar.",
+    "synonyms": [
+      "control",
+      "adjust",
+      "manage"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "replace",
+    "pos": "verb",
+    "phonetic": "/rɪˈpleɪs/",
+    "level": "B1",
+    "meaning": "yerini almak, değiştirmek (replace A with B)",
+    "example": "The factory replaced most of its workers with robots.",
+    "exampleTr": "Fabrika işçilerinin çoğunun yerine robotları koydu.",
+    "synonyms": [
+      "substitute",
+      "take the place of",
+      "swap"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "resistance",
+    "pos": "noun",
+    "phonetic": "/rɪˈzɪs.təns/",
+    "level": "B2",
+    "meaning": "direnç, mukavemet, karşı koyma",
+    "example": "Vitamin C from vegetables and fruit increases our resistance to cold.",
+    "exampleTr": "Sebze ve meyvelerden alınan C vitamini soğuk algınlığına karşı direncimizi artırır.",
+    "synonyms": [
+      "immunity",
+      "opposition",
+      "defiance"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "maintain",
+    "pos": "verb",
+    "phonetic": "/meɪnˈteɪn/",
+    "level": "B2",
+    "meaning": "korumak, sürdürmek, devam ettirmek",
+    "example": "Calcium from milk, cheese and yogurt helps build and maintain strong bones and teeth.",
+    "exampleTr": "Süt, peynir ve yoğurttan alınan kalsiyum güçlü kemik ve dişlerin oluşmasına ve korunmasına yardımcı olur.",
+    "synonyms": [
+      "preserve",
+      "keep",
+      "sustain"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "either...or",
+    "pos": "conj.",
+    "phonetic": "/ˈaɪ.ðər ɔːr/",
+    "level": "A2",
+    "meaning": "ya ... ya da ...",
+    "example": "You can either take the bus or walk. It's up to you.",
+    "exampleTr": "Ya otobüse binebilirsin ya da yürüyebilirsin. Sana kalmış.",
+    "synonyms": [
+      "one or the other"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "unequal",
+    "pos": "adj.",
+    "phonetic": "/ʌnˈiː.kwəl/",
+    "level": "B2",
+    "meaning": "eşit olmayan, adaletsiz (zıt: equal)",
+    "example": "People are unequal in their capacities.",
+    "exampleTr": "İnsanlar kapasiteleri bakımından eşit değildir.",
+    "synonyms": [
+      "uneven",
+      "disproportionate",
+      "unfair"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "spread",
+    "pos": "verb",
+    "phonetic": "/spred/",
+    "level": "B1",
+    "meaning": "yayılmak, yaymak, bulaşmak",
+    "example": "The smoke soon spread into all the rooms in the house.",
+    "exampleTr": "Duman kısa sürede evdeki tüm odalara yayıldı.",
+    "synonyms": [
+      "expand",
+      "circulate",
+      "disperse"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "abandon",
+    "pos": "verb",
+    "phonetic": "/əˈbæn.dən/",
+    "level": "B2",
+    "meaning": "terk etmek, vazgeçmek, yarıda bırakmak",
+    "example": "She had to abandon the research project when the grant money dried up.",
+    "exampleTr": "Hibe parası tükenince araştırma projesini yarıda bırakmak zorunda kaldı.",
+    "synonyms": [
+      "give up",
+      "desert",
+      "forsake"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "commonly",
+    "pos": "adv.",
+    "phonetic": "/ˈkɒm.ən.li/",
+    "level": "B1",
+    "meaning": "yaygın olarak, sıkça, genellikle",
+    "example": "These caterpillars are commonly found on nettles.",
+    "exampleTr": "Bu tırtıllar yaygın olarak ısırgan otlarının üzerinde bulunur.",
+    "synonyms": [
+      "frequently",
+      "often",
+      "widely"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "increasingly",
+    "pos": "adv.",
+    "phonetic": "/ɪnˈkriː.sɪŋ.li/",
+    "level": "B2",
+    "meaning": "giderek artan bir şekilde (increasing: artan)",
+    "example": "Marketers are increasingly using video to create meaningful emotional connections with their consumers.",
+    "exampleTr": "Pazarlamacılar tüketicileriyle anlamlı duygusal bağlar kurmak için giderek daha fazla video kullanıyor.",
+    "synonyms": [
+      "progressively",
+      "more and more",
+      "steadily"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "remote",
+    "pos": "adj.",
+    "phonetic": "/rɪˈməʊt/",
+    "level": "B2",
+    "meaning": "uzak, ücra, izole",
+    "example": "The farmhouse is remote from any other buildings.",
+    "exampleTr": "Çiftlik evi diğer tüm binalardan uzaktadır.",
+    "synonyms": [
+      "distant",
+      "isolated",
+      "faraway"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "tend to",
+    "pos": "phr. v.",
+    "phonetic": "/tend tuː/",
+    "level": "B1",
+    "meaning": "eğiliminde olmak, genellikle yapmak",
+    "example": "July and August tend to be our busiest months.",
+    "exampleTr": "Temmuz ve Ağustos ayları genellikle en yoğun aylarımız olma eğilimindedir.",
+    "synonyms": [
+      "be inclined to",
+      "be likely to",
+      "usually"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "threaten",
+    "pos": "verb",
+    "phonetic": "/ˈθret.ən/",
+    "level": "B2",
+    "meaning": "tehdit etmek, tehlikeye atmak (threatening / threatened)",
+    "example": "His knee problem is threatening his cycling career.",
+    "exampleTr": "Dizindeki sorun bisiklet kariyerini tehdit ediyor.",
+    "synonyms": [
+      "endanger",
+      "jeopardize",
+      "intimidate"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "invention",
+    "pos": "noun",
+    "phonetic": "/ɪnˈven.ʃən/",
+    "level": "B1",
+    "meaning": "icat, buluş (invent: icat etmek / inventor: mucit)",
+    "example": "A lot of great inventions have come from America.",
+    "exampleTr": "Birçok harika icat Amerika'dan çıkmıştır.",
+    "synonyms": [
+      "creation",
+      "innovation",
+      "discovery"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "loss",
+    "pos": "noun",
+    "phonetic": "/lɒs/",
+    "level": "B1",
+    "meaning": "kayıp, zarar, yitim",
+    "example": "Weight loss should be gradual.",
+    "exampleTr": "Kilo kaybı kademeli olmalıdır.",
+    "synonyms": [
+      "deprivation",
+      "reduction",
+      "deficit"
+    ],
+    "unit": "RHO7: Food, Diet & Languages"
+  },
+  {
+    "word": "gap",
+    "pos": "noun",
+    "phonetic": "/ɡæp/",
+    "level": "B1",
+    "meaning": "boşluk, fark, uçurum",
+    "example": "There is still a noticeable gender gap in some engineering fields.",
+    "exampleTr": "Bazı mühendislik alanlarında hala belirgin bir cinsiyet farkı bulunmaktadır.",
+    "synonyms": [
+      "divide",
+      "disparity",
+      "opening"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "deal with",
+    "pos": "phr. v.",
+    "phonetic": "/diːl wɪð/",
+    "level": "B1",
+    "meaning": "başa çıkmak, ilgilenmek, ele almak",
+    "example": "Students need to learn how to deal with exam stress effectively.",
+    "exampleTr": "Öğrencilerin sınav stresiyle etkili bir şekilde nasıl başa çıkacaklarını öğrenmeleri gerekir.",
+    "synonyms": [
+      "handle",
+      "cope with",
+      "manage"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "confident",
+    "pos": "adj.",
+    "phonetic": "/ˈkɒn.fɪ.dənt/",
+    "level": "B1",
+    "meaning": "kendinden emin, özgüvenli",
+    "example": "She feels confident about passing the English proficiency exam.",
+    "exampleTr": "İngilizce yeterlilik sınavını geçme konusunda kendinden emin hissediyor.",
+    "synonyms": [
+      "self-assured",
+      "certain",
+      "positive"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "damage",
+    "pos": "noun",
+    "phonetic": "/ˈdæm.ɪdʒ/",
+    "level": "B1",
+    "meaning": "hasar, zarar (give/cause damage to)",
+    "example": "Air pollution can cause serious damage to human health.",
+    "exampleTr": "Hava kirliliği insan sağlığına ciddi zarar verebilir.",
+    "synonyms": [
+      "harm",
+      "injury",
+      "destruction"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "fall behind",
+    "pos": "phr. v.",
+    "phonetic": "/fɔːl bɪˈhaɪnd/",
+    "level": "B1",
+    "meaning": "geri kalmak (fall behind peers / the program)",
+    "example": "If you miss too many classes, you might fall behind the program.",
+    "exampleTr": "Çok fazla ders kaçırırsan programın gerisinde kalabilirsin.",
+    "synonyms": [
+      "lag behind",
+      "drop back"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "similar",
+    "pos": "adj.",
+    "phonetic": "/ˈsɪm.ɪ.lər/",
+    "level": "A2",
+    "meaning": "benzer (similar to; zıt: different from)",
+    "example": "He is similar to his peers in his interests.",
+    "exampleTr": "İlgi alanları bakımından yaşıtlarına benzer.",
+    "synonyms": [
+      "alike",
+      "comparable",
+      "resembling"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "compete",
+    "pos": "verb",
+    "phonetic": "/kəmˈpiːt/",
+    "level": "B1",
+    "meaning": "rekabet etmek, yarışmak (compete with; competition / competitor)",
+    "example": "Small local businesses find it difficult to compete with global chains.",
+    "exampleTr": "Küçük yerel işletmeler küresel zincirlerle rekabet etmekte zorlanıyor.",
+    "synonyms": [
+      "contend",
+      "rival",
+      "vie"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "include",
+    "pos": "verb",
+    "phonetic": "/ɪnˈkluːd/",
+    "level": "A2",
+    "meaning": "içermek, dahil etmek, kapsamak",
+    "example": "The course syllabus includes both academic reading and writing tasks.",
+    "exampleTr": "Ders izlencesi hem akademik okuma hem de yazma görevlerini içerir.",
+    "synonyms": [
+      "contain",
+      "incorporate",
+      "comprise"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "polite",
+    "pos": "adj.",
+    "phonetic": "/pəˈlaɪt/",
+    "level": "A2",
+    "meaning": "kibar, nazik (zıt: impolite: kaba)",
+    "example": "It is considered polite to thank the host after dinner.",
+    "exampleTr": "Akşam yemeğinden sonra ev sahibine teşekkür etmek kibarlık sayılır.",
+    "synonyms": [
+      "courteous",
+      "respectful",
+      "well-mannered"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "habit",
+    "pos": "noun",
+    "phonetic": "/ˈhæb.ɪt/",
+    "level": "A2",
+    "meaning": "alışkanlık, huy",
+    "example": "Reviewing new vocabulary every day is a great study habit.",
+    "exampleTr": "Her gün yeni kelimeleri tekrar etmek harika bir çalışma alışkanlığıdır.",
+    "synonyms": [
+      "routine",
+      "custom",
+      "practice"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "own",
+    "pos": "verb",
+    "phonetic": "/əʊn/",
+    "level": "A2",
+    "meaning": "sahip olmak, maliki olmak",
+    "example": "Many people hope to own a house by the sea one day.",
+    "exampleTr": "Birçok insan bir gün deniz kenarında bir eve sahip olmayı umut eder.",
+    "synonyms": [
+      "possess",
+      "have",
+      "hold"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "wise",
+    "pos": "adj.",
+    "phonetic": "/waɪz/",
+    "level": "B1",
+    "meaning": "bilge, akıllı, sağduyulu",
+    "example": "Seeking advice from an experienced mentor is always a wise move.",
+    "exampleTr": "Deneyimli bir akıl hocasından tavsiye almak her zaman akıllıca bir harekettir.",
+    "synonyms": [
+      "sensible",
+      "sage",
+      "prudent"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "freedom",
+    "pos": "noun",
+    "phonetic": "/ˈfriː.dəm/",
+    "level": "B1",
+    "meaning": "özgürlük, hürriyet (free: özgür)",
+    "example": "The Statue of Liberty is widely recognized as a symbol of freedom.",
+    "exampleTr": "Özgürlük Heykeli yaygın olarak özgürlüğün bir sembolü olarak kabul edilir.",
+    "synonyms": [
+      "liberty",
+      "independence",
+      "autonomy"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "universal",
+    "pos": "adj.",
+    "phonetic": "/ˌjuː.nɪˈvɜː.səl/",
+    "level": "B2",
+    "meaning": "evrensel, genel, tüm dünyayı kapsayan",
+    "example": "Smiling is a universal expression of friendliness across all cultures.",
+    "exampleTr": "Gülümsemek tüm kültürlerde dostluğun evrensel bir ifadesidir.",
+    "synonyms": [
+      "worldwide",
+      "global",
+      "general"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "standard",
+    "pos": "adj.",
+    "phonetic": "/ˈstæn.dəd/",
+    "level": "B1",
+    "meaning": "standart, ölçünlü, alışılmış",
+    "example": "English has become the standard language for international scientific publications.",
+    "exampleTr": "İngilizce uluslararası bilimsel yayınlar için standart dil haline gelmiştir.",
+    "synonyms": [
+      "regular",
+      "normal",
+      "conventional"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "symbol",
+    "pos": "noun",
+    "phonetic": "/ˈsɪm.bəl/",
+    "level": "B1",
+    "meaning": "sembol, simge (symbolize: simgelemek)",
+    "example": "The monument has become a national symbol of peace and unity.",
+    "exampleTr": "Anıt, barış ve birliğin ulusal bir sembolü haline geldi.",
+    "synonyms": [
+      "emblem",
+      "sign",
+      "representation"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "design",
+    "pos": "verb",
+    "phonetic": "/dɪˈzaɪn/",
+    "level": "B1",
+    "meaning": "tasarlamak, dizayn etmek (designer: tasarımcı)",
+    "example": "A famous French sculptor helped design the structure of the monument.",
+    "exampleTr": "Ünlü bir Fransız heykeltıraş anıtın yapısını tasarlamaya yardımcı oldu.",
+    "synonyms": [
+      "plan",
+      "create",
+      "draft"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "scenery",
+    "pos": "noun",
+    "phonetic": "/ˈsiː.nər.i/",
+    "level": "B1",
+    "meaning": "manzara, doğal görünüm",
+    "example": "Visitors can climb to the top to enjoy the breathtaking harbour scenery.",
+    "exampleTr": "Ziyaretçiler nefes kesici liman manzarasının tadını çıkarmak için tepeye çıkabilirler.",
+    "synonyms": [
+      "landscape",
+      "view",
+      "vista"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "harbour",
+    "pos": "noun",
+    "phonetic": "/ˈhɑː.bər/",
+    "level": "B1",
+    "meaning": "liman",
+    "example": "Large ships enter and leave New York Harbour every single day.",
+    "exampleTr": "Büyük gemiler her gün New York Limanı'na girip çıkar.",
+    "synonyms": [
+      "port",
+      "dock",
+      "haven"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "gift",
+    "pos": "noun",
+    "phonetic": "/ɡɪft/",
+    "level": "A2",
+    "meaning": "hediye, armağan, yetenek",
+    "example": "The Statue of Liberty was given to the USA as a gift from France.",
+    "exampleTr": "Özgürlük Heykeli Fransa'dan ABD'ye bir hediye olarak verildi.",
+    "synonyms": [
+      "present",
+      "offering",
+      "donation"
+    ],
+    "unit": "MTR1: Week 1"
+  },
+  {
+    "word": "inherit",
+    "pos": "verb",
+    "phonetic": "/ɪnˈher.ɪt/",
+    "level": "B2",
+    "meaning": "miras almak, kalıtımla geçmek",
+    "example": "Hetty Robinson inherited a massive fortune from her wealthy family.",
+    "exampleTr": "Hetty Robinson varlıklı ailesinden devasa bir servet miras aldı.",
+    "synonyms": [
+      "come into",
+      "be left",
+      "receive"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "fortune",
+    "pos": "noun",
+    "phonetic": "/ˈfɔː.tʃuːn/",
+    "level": "B2",
+    "meaning": "servet, büyük mal varlığı, talih",
+    "example": "She invested wisely and doubled her fortune within a few years.",
+    "exampleTr": "Akıllıca yatırım yaptı ve birkaç yıl içinde servetini ikiye katladı.",
+    "synonyms": [
+      "wealth",
+      "riches",
+      "treasure"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "be named",
+    "pos": "verb",
+    "phonetic": "/biː neɪmd/",
+    "level": "A2",
+    "meaning": "adı verilmek, adlandırılmak",
+    "example": "The new research center was named after a pioneering scientist.",
+    "exampleTr": "Yeni araştırma merkezine öncü bir bilim insanının adı verildi.",
+    "synonyms": [
+      "be called",
+      "be titled",
+      "be designated"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "complain",
+    "pos": "verb",
+    "phonetic": "/kəmˈpleɪn/",
+    "level": "B1",
+    "meaning": "şikayet etmek, yakınmak (complain about)",
+    "example": "Customers rarely complain about the service when staff are polite.",
+    "exampleTr": "Personel kibar olduğunda müşteriler hizmetten nadiren şikayet eder.",
+    "synonyms": [
+      "protest",
+      "grumble",
+      "object"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "wealthy",
+    "pos": "adj.",
+    "phonetic": "/ˈwel.θi/",
+    "level": "B1",
+    "meaning": "zengin, varlıklı",
+    "example": "Despite being extremely wealthy, she lived a very simple life.",
+    "exampleTr": "Son derece zengin olmasına rağmen çok sade bir hayat yaşadı.",
+    "synonyms": [
+      "rich",
+      "affluent",
+      "prosperous"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "intelligent",
+    "pos": "adj.",
+    "phonetic": "/ɪnˈtel.ɪ.dʒənt/",
+    "level": "B1",
+    "meaning": "zeki, akıllı",
+    "example": "She was an intelligent investor who understood financial markets well.",
+    "exampleTr": "Finansal piyasaları iyi anlayan zeki bir yatırımcıydı.",
+    "synonyms": [
+      "smart",
+      "clever",
+      "bright"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "mean",
+    "pos": "adj.",
+    "phonetic": "/miːn/",
+    "level": "B1",
+    "meaning": "cimri, eli sıkı, kaba",
+    "example": "He was so mean with money that he refused to pay for heating in winter.",
+    "exampleTr": "Para konusunda o kadar cimriydi ki kışın ısınma masrafını ödemeyi reddetti.",
+    "synonyms": [
+      "stingy",
+      "miserly",
+      "unkind"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "population",
+    "pos": "noun",
+    "phonetic": "/ˌpɒp.jəˈleɪ.ʃən/",
+    "level": "B1",
+    "meaning": "nüfus",
+    "example": "As the global population grows, cities need new housing solutions.",
+    "exampleTr": "Küresel nüfus arttıkça şehirlerin yeni konut çözümlerine ihtiyacı oluyor.",
+    "synonyms": [
+      "inhabitants",
+      "residents",
+      "citizenry"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "futuristic",
+    "pos": "adj.",
+    "phonetic": "/ˌfjuː.tʃəˈrɪs.tɪk/",
+    "level": "B2",
+    "meaning": "fütüristik, geleceğe yönelik, çok modern",
+    "example": "Engineers are working on futuristic designs for floating cities in the sea.",
+    "exampleTr": "Mühendisler denizde yüzen şehirler için fütüristik tasarımlar üzerinde çalışıyor.",
+    "synonyms": [
+      "avant-garde",
+      "ultra-modern",
+      "forward-looking"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "affordable",
+    "pos": "adj.",
+    "phonetic": "/əˈfɔː.də.bəl/",
+    "level": "B2",
+    "meaning": "ekonomik, bütçeye uygun (zıt: unaffordable; afford: gücü yetmek)",
+    "example": "Public transportation makes commuting affordable for university students.",
+    "exampleTr": "Toplu taşıma, üniversite öğrencileri için işe gidip gelmeyi ekonomik hale getirir.",
+    "synonyms": [
+      "inexpensive",
+      "reasonable",
+      "economical"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "agricultural",
+    "pos": "adj.",
+    "phonetic": "/ˌæɡ.rɪˈkʌl.tʃər.əl/",
+    "level": "B2",
+    "meaning": "tarımsal, tarımla ilgili (agriculture: tarım)",
+    "example": "Kwanzaa has its roots in traditional African agricultural festivals.",
+    "exampleTr": "Kwanzaa'nın kökleri geleneksel Afrika tarım festivallerine dayanır.",
+    "synonyms": [
+      "farming",
+      "agrarian",
+      "rural"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "religious",
+    "pos": "adj.",
+    "phonetic": "/rɪˈlɪdʒ.əs/",
+    "level": "B1",
+    "meaning": "dini, inançla ilgili (religion: din)",
+    "example": "Kwanzaa is a cultural celebration rather than a religious festival.",
+    "exampleTr": "Kwanzaa dini bir bayramdan ziyade kültürel bir kutlamadır.",
+    "synonyms": [
+      "spiritual",
+      "sacred",
+      "devout"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "hold",
+    "pos": "verb",
+    "phonetic": "/həʊld/",
+    "level": "B1",
+    "meaning": "düzenlemek, yapmak, tutmak (hold a festival/meeting)",
+    "example": "The community holds an annual festival to celebrate the harvest.",
+    "exampleTr": "Topluluk hasadı kutlamak için her yıl bir festival düzenler.",
+    "synonyms": [
+      "organize",
+      "host",
+      "conduct"
+    ],
+    "unit": "MTR1: Week 2"
+  },
+  {
+    "word": "be worth",
+    "pos": "adj.",
+    "phonetic": "/biː wɜːθ/",
+    "level": "B1",
+    "meaning": "değerinde olmak, değmek (be worth + n / V-ing)",
+    "example": "Picking fresh apples in the countryside is an experience well worth trying.",
+    "exampleTr": "Kırsalda taze elma toplamak denemeye kesinlikle değecek bir deneyimdir.",
+    "synonyms": [
+      "merit",
+      "justify",
+      "be valuable"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "local",
+    "pos": "adj.",
+    "phonetic": "/ˈləʊ.kəl/",
+    "level": "A2",
+    "meaning": "yerel, yöresel, mahalli",
+    "example": "Buying from local farmers supports the regional economy.",
+    "exampleTr": "Yerel çiftçilerden alışveriş yapmak bölgesel ekonomiyi destekler.",
+    "synonyms": [
+      "regional",
+      "neighborhood",
+      "community"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "regarding",
+    "pos": "prep.",
+    "phonetic": "/rɪˈɡɑː.dɪŋ/",
+    "level": "B2",
+    "meaning": "ile ilgili olarak, hakkında, dair",
+    "example": "Please contact the office if you have any questions regarding finance.",
+    "exampleTr": "Finans ile ilgili herhangi bir sorunuz varsa lütfen ofisle iletişime geçin.",
+    "synonyms": [
+      "concerning",
+      "about",
+      "with respect to"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "advise",
+    "pos": "verb",
+    "phonetic": "/ədˈvaɪz/",
+    "level": "B1",
+    "meaning": "tavsiye etmek, öğüt vermek (advice: tavsiye)",
+    "example": "Experts advise consumers to store apples in a cool, dark place.",
+    "exampleTr": "Uzmanlar tüketicilere elmaları serin ve karanlık bir yerde saklamalarını tavsiye ediyor.",
+    "synonyms": [
+      "recommend",
+      "counsel",
+      "suggest"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "store",
+    "pos": "verb",
+    "phonetic": "/stɔːr/",
+    "level": "B1",
+    "meaning": "depolamak, saklamak (storage: depolama)",
+    "example": "Proper cold storage keeps harvested fruit fresh throughout the winter.",
+    "exampleTr": "Uygun soğuk depolama, hasat edilen meyveleri kış boyunca taze tutar.",
+    "synonyms": [
+      "keep",
+      "preserve",
+      "stockpile"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "belief",
+    "pos": "noun",
+    "phonetic": "/bɪˈliːf/",
+    "level": "B1",
+    "meaning": "inanç, kanı, görüş (believe: inanmak)",
+    "example": "The Shakers were a religious group with strict social beliefs.",
+    "exampleTr": "Shaker'lar katı toplumsal inançlara sahip dini bir gruptu.",
+    "synonyms": [
+      "faith",
+      "conviction",
+      "principle"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "community",
+    "pos": "noun",
+    "phonetic": "/kəˈmjuː.nə.ti/",
+    "level": "B1",
+    "meaning": "topluluk, camia, halk",
+    "example": "The METU community values academic freedom and collaboration.",
+    "exampleTr": "ODTÜ camiası akademik özgürlüğe ve iş birliğine değer verir.",
+    "synonyms": [
+      "society",
+      "group",
+      "public"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "separate",
+    "pos": "verb",
+    "phonetic": "/ˈsep.ər.eɪt/",
+    "level": "B1",
+    "meaning": "ayırmak, bölüştürmek (separate A from B)",
+    "example": "They chose to separate themselves from mainstream society.",
+    "exampleTr": "Kendilerini ana akım toplumdan ayırmayı seçtiler.",
+    "synonyms": [
+      "divide",
+      "isolate",
+      "detach"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "worship",
+    "pos": "verb",
+    "phonetic": "/ˈwɜː.ʃɪp/",
+    "level": "B2",
+    "meaning": "ibadet etmek, tapmak (worship: ibadet)",
+    "example": "Members of the community gathered every Sunday to worship together.",
+    "exampleTr": "Topluluk üyeleri birlikte ibadet etmek için her Pazar bir araya gelirdi.",
+    "synonyms": [
+      "pray",
+      "revere",
+      "honor"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "creative",
+    "pos": "adj.",
+    "phonetic": "/kriˈeɪ.tɪv/",
+    "level": "B1",
+    "meaning": "yaratıcı (creativity: yaratıcılık)",
+    "example": "They were known for their simple yet highly creative furniture designs.",
+    "exampleTr": "Sade ama son derece yaratıcı mobilya tasarımlarıyla tanınırlardı.",
+    "synonyms": [
+      "imaginative",
+      "inventive",
+      "artistic"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "eventually",
+    "pos": "adv.",
+    "phonetic": "/ɪˈven.tʃu.ə.li/",
+    "level": "B1",
+    "meaning": "sonunda, nihayetinde, eninde sonunda",
+    "example": "After years of research, scientists eventually reached a consensus.",
+    "exampleTr": "Yıllar süren araştırmaların ardından bilim insanları sonunda fikir birliğine vardı.",
+    "synonyms": [
+      "finally",
+      "ultimately",
+      "in the end"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "extremely",
+    "pos": "adv.",
+    "phonetic": "/ɪkˈstriːm.li/",
+    "level": "B1",
+    "meaning": "son derece, aşırı derecede (extreme: aşırı)",
+    "example": "Their lifestyle seemed extremely unusual to outsiders.",
+    "exampleTr": "Yaşam tarzları dışarıdakilere son derece sıra dışı görünüyordu.",
+    "synonyms": [
+      "exceptionally",
+      "exceedingly",
+      "very"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "admit",
+    "pos": "verb",
+    "phonetic": "/ədˈmɪt/",
+    "level": "B1",
+    "meaning": "itiraf etmek, kabul etmek (admit doing sth)",
+    "example": "He admitted making an error in the initial calculations.",
+    "exampleTr": "İlk hesaplamalarda bir hata yaptığını kabul etti.",
+    "synonyms": [
+      "confess",
+      "acknowledge",
+      "concede"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "wonder",
+    "pos": "verb",
+    "phonetic": "/ˈwʌn.dər/",
+    "level": "B1",
+    "meaning": "merak etmek, şaşmak",
+    "example": "Astronomers have long wondered about the true origins of the moon.",
+    "exampleTr": "Astronomlar ayın gerçek kökenini uzun süredir merak etmektedir.",
+    "synonyms": [
+      "ponder",
+      "speculate",
+      "ask oneself"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "develop",
+    "pos": "verb",
+    "phonetic": "/dɪˈvel.əp/",
+    "level": "B1",
+    "meaning": "geliştirmek, ortaya koymak (develop theories)",
+    "example": "Scientists develop theories to explain natural phenomena.",
+    "exampleTr": "Bilim insanları doğal olayları açıklamak için teoriler geliştirirler.",
+    "synonyms": [
+      "formulate",
+      "create",
+      "advance"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "prove",
+    "pos": "verb",
+    "phonetic": "/pruːv/",
+    "level": "B1",
+    "meaning": "kanıtlamak, ispatlamak (proof: kanıt)",
+    "example": "Moon rocks brought back by astronauts helped prove the giant-impact theory.",
+    "exampleTr": "Astronotlar tarafından geri getirilen ay taşları dev çarpışma teorisini kanıtlamaya yardımcı oldu.",
+    "synonyms": [
+      "demonstrate",
+      "verify",
+      "confirm"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "possible",
+    "pos": "adj.",
+    "phonetic": "/ˈpɒs.ə.bəl/",
+    "level": "A2",
+    "meaning": "mümkün, olası (zıt: impossible: imkansız)",
+    "example": "Is it possible for humans to build a permanent base on the moon?",
+    "exampleTr": "İnsanların ayda kalıcı bir üs inşa etmesi mümkün müdür?",
+    "synonyms": [
+      "feasible",
+      "achievable",
+      "likely"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "orbit",
+    "pos": "noun",
+    "phonetic": "/ˈɔː.bɪt/",
+    "level": "B2",
+    "meaning": "yörünge (orbit: yörüngesinde dönmek)",
+    "example": "The moon completes one orbit around the Earth roughly every 27 days.",
+    "exampleTr": "Ay, Dünya etrafındaki bir yörüngeyi yaklaşık 27 günde tamamlar.",
+    "synonyms": [
+      "path",
+      "trajectory",
+      "circle"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "impact",
+    "pos": "noun",
+    "phonetic": "/ˈɪm.pækt/",
+    "level": "B2",
+    "meaning": "etki, çarpma, darbe (have a great impact on)",
+    "example": "The massive impact threw debris into space, which later formed the moon.",
+    "exampleTr": "Devasa çarpışma uzaya enkaz fırlattı ve bu enkaz daha sonra ayı oluşturdu.",
+    "synonyms": [
+      "effect",
+      "collision",
+      "influence"
+    ],
+    "unit": "MTR1: Week 3"
+  },
+  {
+    "word": "naturally",
+    "pos": "adv.",
+    "phonetic": "/ˈnætʃ.ər.əl.i/",
+    "level": "B1",
+    "meaning": "doğal olarak, kendiliğinden",
+    "example": "Corn grows naturally in warm climates with plenty of sunshine.",
+    "exampleTr": "Mısır bol güneş alan sıcak iklimlerde doğal olarak yetişir.",
+    "synonyms": [
+      "organically",
+      "by nature",
+      "normally"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "be low in",
+    "pos": "adj.",
+    "phonetic": "/biː ləʊ ɪn/",
+    "level": "B1",
+    "meaning": "bakımından düşük/az olmak (zıt: be rich in)",
+    "example": "Fresh vegetables are low in calories and rich in essential vitamins.",
+    "exampleTr": "Taze sebzeler kalori bakımından düşük, temel vitaminler bakımından zengindir.",
+    "synonyms": [
+      "deficient in",
+      "lacking in"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "digestive",
+    "pos": "adj.",
+    "phonetic": "/daɪˈdʒes.tɪv/",
+    "level": "B2",
+    "meaning": "sindirimle ilgili (digestive system: sindirim sistemi)",
+    "example": "Whole grains support a healthy digestive system.",
+    "exampleTr": "Tam tahıllar sağlıklı bir sindirim sistemini destekler.",
+    "synonyms": [
+      "gastrointestinal",
+      "metabolic"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "nervous",
+    "pos": "adj.",
+    "phonetic": "/ˈnɜː.vəs/",
+    "level": "B1",
+    "meaning": "sinirle ilgili, gergin (nervous system: sinir sistemi)",
+    "example": "Certain vitamin deficiencies can lead to nervous system disorders.",
+    "exampleTr": "Bazı vitamin eksiklikleri sinir sistemi bozukluklarına yol açabilir.",
+    "synonyms": [
+      "neural",
+      "anxious",
+      "tense"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "lead to",
+    "pos": "phr. v.",
+    "phonetic": "/liːd tuː/",
+    "level": "B1",
+    "meaning": "yol açmak, neden olmak, sebebiyet vermek",
+    "example": "Unhealthy eating habits can lead to chronic diseases.",
+    "exampleTr": "Sağlıksız beslenme alışkanlıkları kronik hastalıklara yol açabilir.",
+    "synonyms": [
+      "cause",
+      "result in",
+      "bring about"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "performance",
+    "pos": "noun",
+    "phonetic": "/pəˈfɔː.məns/",
+    "level": "B1",
+    "meaning": "performans, başarı, gösteri",
+    "example": "Proper nutrition and rest lead to improved performance in exams.",
+    "exampleTr": "Doğru beslenme ve dinlenme sınavlarda gelişmiş performansa yol açar.",
+    "synonyms": [
+      "achievement",
+      "execution",
+      "output"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "improve",
+    "pos": "verb",
+    "phonetic": "/ɪmˈpruːv/",
+    "level": "A2",
+    "meaning": "geliştirmek, iyileştirmek (improvement: gelişme)",
+    "example": "Regular exercise can significantly improve your productivity.",
+    "exampleTr": "Düzenli egzersiz üretkenliğinizi önemli ölçüde iyileştirebilir.",
+    "synonyms": [
+      "enhance",
+      "boost",
+      "better"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "lack",
+    "pos": "noun",
+    "phonetic": "/læk/",
+    "level": "B1",
+    "meaning": "eksiklik, yoksunluk (a lack of sth)",
+    "example": "A lack of sleep negatively affects memory and concentration.",
+    "exampleTr": "Uyku eksikliği hafızayı ve konsantrasyonu olumsuz etkiler.",
+    "synonyms": [
+      "shortage",
+      "deficiency",
+      "absence"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "reduction",
+    "pos": "noun",
+    "phonetic": "/rɪˈdʌk.ʃən/",
+    "level": "B2",
+    "meaning": "azalma, düşüş, indirim (reduction in sth)",
+    "example": "Even a small reduction in stress can improve overall well-being.",
+    "exampleTr": "Stresteki küçük bir azalma bile genel iyilik halini iyileştirebilir.",
+    "synonyms": [
+      "decrease",
+      "drop",
+      "cut"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "alert",
+    "pos": "adj.",
+    "phonetic": "/əˈlɜːt/",
+    "level": "B2",
+    "meaning": "uyanık, tetikte, dikkatli (keep sb alert)",
+    "example": "Taking short breaks during study sessions helps keep you alert.",
+    "exampleTr": "Ders çalışma seansları sırasında kısa molalar vermek sizi uyanık tutmaya yardımcı olur.",
+    "synonyms": [
+      "attentive",
+      "awake",
+      "vigilant"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "disrupt",
+    "pos": "verb",
+    "phonetic": "/dɪsˈrʌpt/",
+    "level": "B2",
+    "meaning": "bozmak, aksatmak, sekteye uğratmak",
+    "example": "Checking your phone constantly can totally disrupt your study focus.",
+    "exampleTr": "Telefonunuzu sürekli kontrol etmek ders çalışma odağınızı tamamen bozabilir.",
+    "synonyms": [
+      "interrupt",
+      "disturb",
+      "interfere with"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "attention",
+    "pos": "noun",
+    "phonetic": "/əˈten.ʃən/",
+    "level": "A2",
+    "meaning": "dikkat, özen, ilgi (pay / attract / distract attention)",
+    "example": "Background noise can easily distract students' attention during a test.",
+    "exampleTr": "Arka plan gürültüsü sınav sırasında öğrencilerin dikkatini kolayca dağıtabilir.",
+    "synonyms": [
+      "focus",
+      "concentration",
+      "notice"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "efficiency",
+    "pos": "noun",
+    "phonetic": "/ɪˈfɪʃ.ən.si/",
+    "level": "B2",
+    "meaning": "verimlilik, etkinlik (zıt: inefficiency)",
+    "example": "Hybrid cars are designed to maximize fuel efficiency.",
+    "exampleTr": "Hibrit otomobiller yakıt verimliliğini en üst düzeye çıkarmak için tasarlanmıştır.",
+    "synonyms": [
+      "productivity",
+      "effectiveness",
+      "capability"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "substance",
+    "pos": "noun",
+    "phonetic": "/ˈsʌb.stəns/",
+    "level": "B1",
+    "meaning": "madde, cisim, öz",
+    "example": "Exhaust fumes contain toxic substances that harm the atmosphere.",
+    "exampleTr": "Egzoz dumanları atmosfere zarar veren zehirli maddeler içerir.",
+    "synonyms": [
+      "material",
+      "matter",
+      "compound"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "discharge",
+    "pos": "verb",
+    "phonetic": "/dɪsˈtʃɑːdʒ/",
+    "level": "B2",
+    "meaning": "boşaltmak, salmak, tahliye etmek",
+    "example": "Older vehicles discharge more toxic chemicals into the air.",
+    "exampleTr": "Eski araçlar havaya daha fazla zehirli kimyasal salmaktadır.",
+    "synonyms": [
+      "release",
+      "emit",
+      "expel"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "generate",
+    "pos": "verb",
+    "phonetic": "/ˈdʒen.ə.reɪt/",
+    "level": "B2",
+    "meaning": "üretmek, meydana getirmek (generate electricity/power)",
+    "example": "Solar panels generate clean electricity from sunlight.",
+    "exampleTr": "Güneş panelleri güneş ışığından temiz elektrik üretir.",
+    "synonyms": [
+      "produce",
+      "create",
+      "yield"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "renewable",
+    "pos": "adj.",
+    "phonetic": "/rɪˈnjuː.ə.bəl/",
+    "level": "B2",
+    "meaning": "yenilenebilir (renewable energy sources)",
+    "example": "Countries are investing heavily in renewable energy sources.",
+    "exampleTr": "Ülkeler yenilenebilir enerji kaynaklarına büyük yatırımlar yapıyor.",
+    "synonyms": [
+      "sustainable",
+      "inexhaustible",
+      "green"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "effort",
+    "pos": "noun",
+    "phonetic": "/ˈef.ət/",
+    "level": "B1",
+    "meaning": "çaba, gayret (make an effort / in an effort to)",
+    "example": "Engineers are working hard in an effort to reduce carbon emissions.",
+    "exampleTr": "Mühendisler karbon emisyonlarını azaltma çabasıyla yoğun şekilde çalışıyor.",
+    "synonyms": [
+      "attempt",
+      "endeavor",
+      "exertion"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "set aside",
+    "pos": "phr. v.",
+    "phonetic": "/set əˈsaɪd/",
+    "level": "B2",
+    "meaning": "bir kenara ayırmak (para, bütçe, zaman vb.)",
+    "example": "The government decided to set aside a larger budget for green technology.",
+    "exampleTr": "Hükümet yeşil teknoloji için daha büyük bir bütçe ayırmaya karar verdi.",
+    "synonyms": [
+      "allocate",
+      "reserve",
+      "put aside"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "survive",
+    "pos": "verb",
+    "phonetic": "/səˈvaɪv/",
+    "level": "B1",
+    "meaning": "hayatta kalmak, varlığını sürdürmek",
+    "example": "Wild corn could not survive without human cultivation.",
+    "exampleTr": "Yabani mısır insan yetiştiriciliği olmadan hayatta kalamazdı.",
+    "synonyms": [
+      "endure",
+      "live on",
+      "persist"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "cultivate",
+    "pos": "verb",
+    "phonetic": "/ˈkʌl.tɪ.veɪt/",
+    "level": "B2",
+    "meaning": "ekip biçmek, tarımını yapmak, yetiştirmek",
+    "example": "Native Americans began to cultivate corn thousands of years ago.",
+    "exampleTr": "Yerli Amerikalılar binlerce yıl önce mısır yetiştirmeye başladılar.",
+    "synonyms": [
+      "farm",
+      "grow",
+      "harvest"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "mature",
+    "pos": "adj.",
+    "phonetic": "/məˈtʃʊər/",
+    "level": "B2",
+    "meaning": "olgun, gelişmiş (zıt: immature: olgunlaşmamış)",
+    "example": "Farmers wait until the corn is fully mature before harvesting it.",
+    "exampleTr": "Çiftçiler hasat etmeden önce mısırın tamamen olgunlaşmasını beklerler.",
+    "synonyms": [
+      "ripe",
+      "fully grown",
+      "developed"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "produce",
+    "pos": "verb",
+    "phonetic": "/prəˈdjuːs/",
+    "level": "B1",
+    "meaning": "üretmek, meydana getirmek (production: üretim)",
+    "example": "Each corn plant can produce one or two ears of corn.",
+    "exampleTr": "Her mısır bitkisi bir veya iki koçan mısır üretebilir.",
+    "synonyms": [
+      "yield",
+      "generate",
+      "manufacture"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "roughly",
+    "pos": "adv.",
+    "phonetic": "/ˈrʌf.li/",
+    "level": "B1",
+    "meaning": "yaklaşık olarak, kabaca",
+    "example": "Corn production accounts for roughly a third of the country's grain output.",
+    "exampleTr": "Mısır üretimi ülkenin tahıl üretiminin yaklaşık üçte birini oluşturur.",
+    "synonyms": [
+      "approximately",
+      "about",
+      "around"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "annual",
+    "pos": "adj.",
+    "phonetic": "/ˈæn.ju.əl/",
+    "level": "B2",
+    "meaning": "yıllık, her yıl gerçekleşen",
+    "example": "Annual corn production has reached record levels this year.",
+    "exampleTr": "Yıllık mısır üretimi bu yıl rekor seviyelere ulaştı.",
+    "synonyms": [
+      "yearly",
+      "once-a-year"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "remove",
+    "pos": "verb",
+    "phonetic": "/rɪˈmuːv/",
+    "level": "B1",
+    "meaning": "çıkarmak, kaldırmak, gidermek (remove sth from sth)",
+    "example": "Machines are used to remove the outer leaves from the corn.",
+    "exampleTr": "Mısırdan dış yaprakları çıkarmak için makineler kullanılır.",
+    "synonyms": [
+      "take off",
+      "extract",
+      "eliminate"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "range",
+    "pos": "noun",
+    "phonetic": "/reɪndʒ/",
+    "level": "B1",
+    "meaning": "çeşit, aralık, yelpaze (a range of)",
+    "example": "Corn kernels come in a wide range of colours from white to dark red.",
+    "exampleTr": "Mısır taneleri beyazdan koyu kırmızıya kadar geniş bir renk yelpazesinde bulunur.",
+    "synonyms": [
+      "variety",
+      "spectrum",
+      "selection"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "various",
+    "pos": "adj.",
+    "phonetic": "/ˈveə.ri.əs/",
+    "level": "B1",
+    "meaning": "çeşitli, farklı",
+    "example": "Corn is used as an ingredient in various food products.",
+    "exampleTr": "Mısır çeşitli gıda ürünlerinde bileşen olarak kullanılır.",
+    "synonyms": [
+      "diverse",
+      "different",
+      "numerous"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "discover",
+    "pos": "verb",
+    "phonetic": "/dɪˈskʌv.ər/",
+    "level": "B1",
+    "meaning": "keşfetmek, bulmak, ortaya çıkarmak",
+    "example": "European explorers first discovered corn when they arrived in the Americas.",
+    "exampleTr": "Avrupalı kaşifler mısırı ilk kez Amerika kıtasına vardıklarında keşfettiler.",
+    "synonyms": [
+      "find out",
+      "uncover",
+      "detect"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "grow",
+    "pos": "verb",
+    "phonetic": "/ɡrəʊ/",
+    "level": "A2",
+    "meaning": "büyümek, yetiştirmek (grow - grew - grown)",
+    "example": "Farmers grow different varieties of crops depending on the soil.",
+    "exampleTr": "Çiftçiler toprağa bağlı olarak farklı ürün çeşitleri yetiştirirler.",
+    "synonyms": [
+      "cultivate",
+      "raise",
+      "expand"
+    ],
+    "unit": "MTR1: Week 4"
+  },
+  {
+    "word": "sugar-free",
+    "pos": "adj.",
+    "phonetic": "/ˈʃʊɡ.ə.friː/",
+    "level": "B1",
+    "meaning": "şekersiz, ilave şeker içermeyen",
+    "example": "Many diabetics choose sugar-free desserts to control their blood glucose.",
+    "exampleTr": "Birçok diyabet hastası kan şekerini kontrol altında tutmak için şekersiz tatlıları tercih eder.",
+    "synonyms": [
+      "unsweetened",
+      "without sugar"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "publish",
+    "pos": "verb",
+    "phonetic": "/ˈpʌb.lɪʃ/",
+    "level": "B1",
+    "meaning": "yayımlamak, basmak, neşretmek",
+    "example": "Health organizations regularly publish updated dietary advice.",
+    "exampleTr": "Sağlık kuruluşları düzenli olarak güncel beslenme tavsiyeleri yayımlar.",
+    "synonyms": [
+      "issue",
+      "release",
+      "print"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "guideline",
+    "pos": "noun",
+    "phonetic": "/ˈɡaɪd.laɪn/",
+    "level": "B2",
+    "meaning": "kılavuz, yönerge, temel ilke",
+    "example": "The new nutrition guidelines help patients plan balanced meals.",
+    "exampleTr": "Yeni beslenme yönergeleri hastaların dengeli öğünler planlamasına yardımcı olur.",
+    "synonyms": [
+      "rule",
+      "instruction",
+      "recommendation"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "assist",
+    "pos": "verb",
+    "phonetic": "/əˈsɪst/",
+    "level": "B1",
+    "meaning": "yardım etmek, destek olmak",
+    "example": "Dietitians assist patients in choosing healthy daily menus.",
+    "exampleTr": "Diyetisyenler hastalara sağlıklı günlük menüler seçmelerinde yardımcı olur.",
+    "synonyms": [
+      "help",
+      "aid",
+      "support"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "reduce",
+    "pos": "verb",
+    "phonetic": "/rɪˈdjuːs/",
+    "level": "B1",
+    "meaning": "azaltmak, düşürmek, kısmak",
+    "example": "Doctors advise people to reduce the amount of processed sugar they eat.",
+    "exampleTr": "Doktorlar insanlara yedikleri işlenmiş şeker miktarını azaltmalarını tavsiye ediyor.",
+    "synonyms": [
+      "decrease",
+      "lower",
+      "cut down"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "consumption",
+    "pos": "noun",
+    "phonetic": "/kənˈsʌmp.ʃən/",
+    "level": "B2",
+    "meaning": "tüketim, harcama",
+    "example": "Excessive consumption of sugary drinks increases the risk of diabetes.",
+    "exampleTr": "Şekerli içeceklerin aşırı tüketimi diyabet riskini artırır.",
+    "synonyms": [
+      "intake",
+      "use",
+      "expenditure"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "recommend",
+    "pos": "verb",
+    "phonetic": "/ˌrek.əˈmend/",
+    "level": "B1",
+    "meaning": "tavsiye etmek, önermek",
+    "example": "Nutritionists recommend eating plenty of fiber-rich vegetables.",
+    "exampleTr": "Beslenme uzmanları bol miktarda lif açısından zengin sebze yemeyi önermektedir.",
+    "synonyms": [
+      "advise",
+      "suggest",
+      "endorse"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "label",
+    "pos": "noun",
+    "phonetic": "/ˈleɪ.bəl/",
+    "level": "B1",
+    "meaning": "etiket, yafta",
+    "example": "Reading the label on packaged food shows how much sugar it contains.",
+    "exampleTr": "Paketli gıdaların üzerindeki etiketi okumak ne kadar şeker içerdiğini gösterir.",
+    "synonyms": [
+      "tag",
+      "sticker",
+      "marking"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "border",
+    "pos": "noun",
+    "phonetic": "/ˈbɔː.dər/",
+    "level": "B1",
+    "meaning": "sınır, hudut",
+    "example": "Cultural traditions often cross the border between two neighboring countries.",
+    "exampleTr": "Kültürel gelenekler genellikle iki komşu ülke arasındaki sınırı aşar.",
+    "synonyms": [
+      "boundary",
+      "frontier",
+      "edge"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "crucial",
+    "pos": "adj.",
+    "phonetic": "/ˈkruː.ʃəl/",
+    "level": "B2",
+    "meaning": "çok önemli, kritik, hayati (be crucial for)",
+    "example": "Family approval remains crucial for marriage decisions in many societies.",
+    "exampleTr": "Birçok toplumda evlilik kararları için aile onayı hayati önemini korumaktadır.",
+    "synonyms": [
+      "vital",
+      "critical",
+      "essential"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "out of date",
+    "pos": "adj.",
+    "phonetic": "/ˌaʊt əv ˈdeɪt/",
+    "level": "B1",
+    "meaning": "modası geçmiş, eski, güncel olmayan (zıt: up-to-date)",
+    "example": "Some people believe arranged marriages are completely out of date.",
+    "exampleTr": "Bazı insanlar görücü usulü evliliklerin tamamen modası geçmiş olduğuna inanır.",
+    "synonyms": [
+      "outdated",
+      "old-fashioned",
+      "obsolete"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "view",
+    "pos": "verb",
+    "phonetic": "/vjuː/",
+    "level": "B2",
+    "meaning": "görmek, değerlendirmek, kabul etmek (view sb/sth as)",
+    "example": "Many traditional families view marriage as a union between two families.",
+    "exampleTr": "Birçok geleneksel aile evliliği iki aile arasındaki bir birliktelik olarak görür.",
+    "synonyms": [
+      "regard",
+      "consider",
+      "see"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "occur",
+    "pos": "verb",
+    "phonetic": "/əˈkɜːr/",
+    "level": "B2",
+    "meaning": "meydana gelmek, olmak, vuku bulmak",
+    "example": "Arranged marriages still commonly occur in several parts of the world.",
+    "exampleTr": "Görücü usulü evlilikler dünyanın çeşitli bölgelerinde hala yaygın olarak görülmektedir.",
+    "synonyms": [
+      "happen",
+      "take place",
+      "arise"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "urban",
+    "pos": "adj.",
+    "phonetic": "/ˈɜː.bən/",
+    "level": "B2",
+    "meaning": "kentsel, şehre ait (zıt: rural: kırsal)",
+    "example": "Young people in urban areas often have more freedom in choosing a partner.",
+    "exampleTr": "Kentsel alanlardaki gençler eş seçiminde genellikle daha fazla özgürlüğe sahiptir.",
+    "synonyms": [
+      "city",
+      "metropolitan",
+      "municipal"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "forbid",
+    "pos": "verb",
+    "phonetic": "/fəˈbɪd/",
+    "level": "B2",
+    "meaning": "yasaklamak (forbid sb from doing sth)",
+    "example": "Strict traditions sometimes forbid young people from dating before marriage.",
+    "exampleTr": "Katı gelenekler bazen gençlerin evlilik öncesi flört etmesini yasaklar.",
+    "synonyms": [
+      "prohibit",
+      "ban",
+      "disallow"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "run",
+    "pos": "verb",
+    "phonetic": "/rʌn/",
+    "level": "B1",
+    "meaning": "çalıştırmak, yürütmek (run a software / program)",
+    "example": "You should run a virus check before opening unknown email attachments.",
+    "exampleTr": "Bilinmeyen e-posta eklerini açmadan önce virüs taraması çalıştırmalısınız.",
+    "synonyms": [
+      "execute",
+      "operate",
+      "launch"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "up-to-date",
+    "pos": "adj.",
+    "phonetic": "/ˌʌp.təˈdeɪt/",
+    "level": "B1",
+    "meaning": "güncel, en son bilgilere sahip (keep sb up-to-date on)",
+    "example": "Online platforms keep students up-to-date on course announcements.",
+    "exampleTr": "Çevrimiçi platformlar öğrencileri ders duyuruları konusunda güncel tutar.",
+    "synonyms": [
+      "current",
+      "modern",
+      "latest"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "visualize",
+    "pos": "verb",
+    "phonetic": "/ˈvɪʒ.u.ə.laɪz/",
+    "level": "B2",
+    "meaning": "zihninde canlandırmak, görselleştirmek",
+    "example": "Early computer pioneers could already visualize a global network of machines.",
+    "exampleTr": "İlk bilgisayar öncüleri küresel bir makine ağını şimdiden zihinlerinde canlandırabiliyorlardı.",
+    "synonyms": [
+      "imagine",
+      "envision",
+      "picture"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "innovation",
+    "pos": "noun",
+    "phonetic": "/ˌɪn.əˈveɪ.ʃən/",
+    "level": "B2",
+    "meaning": "yenilik, icat, inovasyon",
+    "example": "The World Wide Web was one of the major innovations in communication history.",
+    "exampleTr": "World Wide Web iletişim tarihindeki en büyük yeniliklerden biriydi.",
+    "synonyms": [
+      "breakthrough",
+      "invention",
+      "advancement"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "utility",
+    "pos": "noun",
+    "phonetic": "/juːˈtɪl.ə.ti/",
+    "level": "B2",
+    "meaning": "kamu hizmeti, fayda, araç (information utility)",
+    "example": "Computer scientists envisioned the internet as a global information utility.",
+    "exampleTr": "Bilgisayar bilimcileri interneti küresel bir bilgi hizmeti olarak hayal ettiler.",
+    "synonyms": [
+      "service",
+      "usefulness",
+      "resource"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "simplify",
+    "pos": "verb",
+    "phonetic": "/ˈsɪm.plɪ.faɪ/",
+    "level": "B2",
+    "meaning": "basitleştirmek, sadeleştirmek, kolaylaştırmak",
+    "example": "Search engines greatly simplify finding information on the internet.",
+    "exampleTr": "Arama motorları internette bilgi bulmayı büyük ölçüde basitleştirir.",
+    "synonyms": [
+      "streamline",
+      "clarify",
+      "make easier"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "convenient",
+    "pos": "adj.",
+    "phonetic": "/kənˈviː.ni.ənt/",
+    "level": "B1",
+    "meaning": "uygun, elverişli, pratik, kullanışlı",
+    "example": "Email is a fast and convenient way to communicate with professors.",
+    "exampleTr": "E-posta, profesörlerle iletişim kurmanın hızlı ve kullanışlı bir yoludur.",
+    "synonyms": [
+      "handy",
+      "practical",
+      "suitable"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "introduce",
+    "pos": "verb",
+    "phonetic": "/ˌɪn.trəˈdjuːs/",
+    "level": "B1",
+    "meaning": "tanıtmak, kullanıma sunmak, tanıştırmak",
+    "example": "Tech companies introduce new digital services every year.",
+    "exampleTr": "Teknoloji şirketleri her yıl yeni dijital hizmetler kullanıma sunmaktadır.",
+    "synonyms": [
+      "launch",
+      "present",
+      "establish"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "foundation",
+    "pos": "noun",
+    "phonetic": "/faʊnˈdeɪ.ʃən/",
+    "level": "B2",
+    "meaning": "temel, dayanak, kuruluş (form the foundation of)",
+    "example": "Early military networks formed the foundation of the modern internet.",
+    "exampleTr": "Erken dönem askeri ağlar modern internetin temelini oluşturdu.",
+    "synonyms": [
+      "basis",
+      "groundwork",
+      "cornerstone"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "assume",
+    "pos": "verb",
+    "phonetic": "/əˈsjuːm/",
+    "level": "B2",
+    "meaning": "varsaymak, sanmak, farz etmek",
+    "example": "The creator of Esperanto assumed that a neutral language would promote world peace.",
+    "exampleTr": "Esperanto'nun yaratıcısı tarafsız bir dilin dünya barışını teşvik edeceğini varsaydı.",
+    "synonyms": [
+      "presume",
+      "suppose",
+      "believe"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "complicated",
+    "pos": "adj.",
+    "phonetic": "/ˈkɒm.plɪ.keɪ.tɪd/",
+    "level": "B1",
+    "meaning": "karmaşık, anlaşılması zor",
+    "example": "Natural languages often have complicated grammar rules and exceptions.",
+    "exampleTr": "Doğal diller genellikle karmaşık dilbilgisi kurallarına ve istisnalara sahiptir.",
+    "synonyms": [
+      "complex",
+      "intricate",
+      "difficult"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "peak",
+    "pos": "noun",
+    "phonetic": "/piːk/",
+    "level": "B2",
+    "meaning": "zirve, doruk (reach its peak: zirveye ulaşmak)",
+    "example": "Interest in Esperanto reached its peak in the early twentieth century.",
+    "exampleTr": "Esperanto'ya olan ilgi yirminci yüzyılın başlarında zirvesine ulaştı.",
+    "synonyms": [
+      "summit",
+      "height",
+      "climax"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "contribute",
+    "pos": "verb",
+    "phonetic": "/kənˈtrɪb.juːt/",
+    "level": "B2",
+    "meaning": "katkıda bulunmak, sebep olmak (contribute to; contribution: katkı)",
+    "example": "Learning a common language can contribute to international understanding.",
+    "exampleTr": "Ortak bir dil öğrenmek uluslararası anlayışa katkıda bulunabilir.",
+    "synonyms": [
+      "add to",
+      "aid",
+      "play a part in"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "misunderstanding",
+    "pos": "noun",
+    "phonetic": "/ˌmɪs.ʌn.dəˈstæn.dɪŋ/",
+    "level": "B2",
+    "meaning": "yanlış anlama, anlaşmazlık",
+    "example": "Language barriers often lead to serious misunderstandings between people.",
+    "exampleTr": "Dil engelleri insanlar arasında sık sık ciddi yanlış anlamalara yol açar.",
+    "synonyms": [
+      "misinterpretation",
+      "confusion",
+      "disagreement"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "facilitate",
+    "pos": "verb",
+    "phonetic": "/fəˈsɪl.ɪ.teɪt/",
+    "level": "C1",
+    "meaning": "kolaylaştırmak, olanak sağlamak",
+    "example": "A shared international language can facilitate global trade and diplomacy.",
+    "exampleTr": "Ortak bir uluslararası dil küresel ticareti ve diplomasiyi kolaylaştırabilir.",
+    "synonyms": [
+      "ease",
+      "assist",
+      "enable"
+    ],
+    "unit": "MTR1: Week 5"
+  },
+  {
+    "word": "evidence",
+    "pos": "noun",
+    "phonetic": "/ˈev.ɪ.dəns/",
+    "level": "B2",
+    "meaning": "kanıt, delil, bulgu",
+    "example": "Doctors have found direct evidence that excess salt raises blood pressure.",
+    "exampleTr": "Doktorlar aşırı tuzun tansiyonu yükselttiğine dair doğrudan kanıtlar buldular.",
+    "synonyms": [
+      "proof",
+      "data",
+      "indication"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "indicate",
+    "pos": "verb",
+    "phonetic": "/ˈɪn.dɪ.keɪt/",
+    "level": "B2",
+    "meaning": "göstermek, işaret etmek, belirtmek",
+    "example": "Studies clearly indicate that lowering sodium intake protects heart health.",
+    "exampleTr": "Araştırmalar sodyum alımını düşürmenin kalp sağlığını koruduğunu açıkça göstermektedir.",
+    "synonyms": [
+      "show",
+      "demonstrate",
+      "point to"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "gradually",
+    "pos": "adv.",
+    "phonetic": "/ˈɡrædʒ.u.ə.li/",
+    "level": "B2",
+    "meaning": "kademeli olarak, yavaş yavaş, giderek",
+    "example": "If you reduce salt gradually, your taste buds will easily adapt.",
+    "exampleTr": "Tuzu kademeli olarak azaltırsanız tat alma tomurcuklarınız kolayca uyum sağlar.",
+    "synonyms": [
+      "steadily",
+      "slowly",
+      "step by step"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "intake",
+    "pos": "noun",
+    "phonetic": "/ˈɪn.teɪk/",
+    "level": "B2",
+    "meaning": "alım, tüketim miktarı (average intake)",
+    "example": "The average daily intake of salt in many countries is higher than recommended.",
+    "exampleTr": "Birçok ülkede günlük ortalama tuz alımı tavsiye edilenden daha yüksektir.",
+    "synonyms": [
+      "consumption",
+      "absorption",
+      "input"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "be keen on",
+    "pos": "adj.",
+    "phonetic": "/biː kiːn ɒn/",
+    "level": "B1",
+    "meaning": "meraklı olmak, çok sevmek, hevesli olmak",
+    "example": "Many young people are keen on trying spicy foods from different cultures.",
+    "exampleTr": "Birçok genç farklı kültürlerden baharatlı yemekler denemeye çok meraklıdır.",
+    "synonyms": [
+      "fond of",
+      "enthusiastic about",
+      "interested in"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "fear",
+    "pos": "verb",
+    "phonetic": "/fɪər/",
+    "level": "B1",
+    "meaning": "korkmak, endişe etmek (fear: korku)",
+    "example": "Health experts greatly fear that processed food consumption will continue to rise.",
+    "exampleTr": "Sağlık uzmanları işlenmiş gıda tüketiminin artmaya devam etmesinden büyük endişe duyuyor.",
+    "synonyms": [
+      "be afraid",
+      "dread",
+      "worry"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "available",
+    "pos": "adj.",
+    "phonetic": "/əˈveɪ.lə.bəl/",
+    "level": "B1",
+    "meaning": "mevcut, ulaşılabilir, piyasada bulunan (zıt: unavailable)",
+    "example": "Exotic spices are now easily available on local grocery shelves.",
+    "exampleTr": "Egzotik baharatlar artık yerel market raflarında kolayca bulunabiliyor.",
+    "synonyms": [
+      "accessible",
+      "obtainable",
+      "on hand"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "force",
+    "pos": "verb",
+    "phonetic": "/fɔːs/",
+    "level": "B1",
+    "meaning": "zorlamak, mecbur bırakmak (force sb to do sth)",
+    "example": "High taxes forced merchants to look for alternative trade routes.",
+    "exampleTr": "Yüksek vergiler tüccarları alternatif ticaret yolları aramaya zorladı.",
+    "synonyms": [
+      "compel",
+      "oblige",
+      "press"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "permission",
+    "pos": "noun",
+    "phonetic": "/pəˈmɪʃ.ən/",
+    "level": "B1",
+    "meaning": "izin, müsaade (permit: izin vermek)",
+    "example": "Foreign ships needed official permission to trade in the port.",
+    "exampleTr": "Yabancı gemilerin limanda ticaret yapabilmek için resmi izne ihtiyacı vardı.",
+    "synonyms": [
+      "authorization",
+      "consent",
+      "approval"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "impression",
+    "pos": "noun",
+    "phonetic": "/ɪmˈpreʃ.ən/",
+    "level": "B2",
+    "meaning": "izlenim, etki",
+    "example": "Early silent films gave audiences the impression of real movement.",
+    "exampleTr": "İlk sessiz filmler izleyicilere gerçek hareket izlenimi veriyordu.",
+    "synonyms": [
+      "feeling",
+      "perception",
+      "effect"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "flourish",
+    "pos": "verb",
+    "phonetic": "/ˈflʌr.ɪʃ/",
+    "level": "C1",
+    "meaning": "gelişmek, serpilmek, parlak dönem yaşamak",
+    "example": "The film industry began to flourish once sound technology was introduced.",
+    "exampleTr": "Ses teknolojisi tanıtıldıktan sonra film endüstrisi hızla gelişmeye başladı.",
+    "synonyms": [
+      "thrive",
+      "prosper",
+      "boom"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "advent",
+    "pos": "noun",
+    "phonetic": "/ˈæd.vent/",
+    "level": "C1",
+    "meaning": "geliş, ortaya çıkış, icat (the advent of sth)",
+    "example": "The advent of television initially reduced cinema attendance.",
+    "exampleTr": "Televizyonun ortaya çıkışı başlangıçta sinemaya katılımı azalttı.",
+    "synonyms": [
+      "arrival",
+      "emergence",
+      "introduction"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "compromise",
+    "pos": "noun",
+    "phonetic": "/ˈkɒm.prə.maɪz/",
+    "level": "B2",
+    "meaning": "uzlaşma, orta yol, taviz (make a compromise)",
+    "example": "Directors often have to make a compromise between artistic vision and budget.",
+    "exampleTr": "Yönetmenler genellikle sanatsal vizyon ile bütçe arasında bir uzlaşma sağlamak zorundadır.",
+    "synonyms": [
+      "agreement",
+      "settlement",
+      "concession"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "associate",
+    "pos": "verb",
+    "phonetic": "/əˈsəʊ.si.eɪt/",
+    "level": "B2",
+    "meaning": "ilişkilendirmek, bağdaştırmak (associate A with B)",
+    "example": "Many people associate Hollywood with big-budget action movies.",
+    "exampleTr": "Birçok insan Hollywood'u yüksek bütçeli aksiyon filmleriyle ilişkilendirir.",
+    "synonyms": [
+      "connect",
+      "link",
+      "relate"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "feature",
+    "pos": "noun",
+    "phonetic": "/ˈfiː.tʃər/",
+    "level": "B1",
+    "meaning": "özellik, nitelik",
+    "example": "Special effects are a key feature of modern science-fiction cinema.",
+    "exampleTr": "Özel efektler modern bilimkurgu sinemasının temel bir özelliğidir.",
+    "synonyms": [
+      "characteristic",
+      "trait",
+      "attribute"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "emerge",
+    "pos": "verb",
+    "phonetic": "/ɪˈmɜːdʒ/",
+    "level": "B2",
+    "meaning": "ortaya çıkmak, belirmek, doğmak (emerge from)",
+    "example": "Independent cinema emerged from filmmakers' desire to tell personal stories.",
+    "exampleTr": "Bağımsız sinema, film yapımcılarının kişisel hikayeler anlatma arzusundan doğdu.",
+    "synonyms": [
+      "appear",
+      "arise",
+      "come out"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "cuisine",
+    "pos": "noun",
+    "phonetic": "/kwɪˈziːn/",
+    "level": "B2",
+    "meaning": "mutfak, yemek kültürü",
+    "example": "Mediterranean cuisine is celebrated worldwide for using olive oil and fresh herbs.",
+    "exampleTr": "Akdeniz mutfağı zeytinyağı ve taze otlar kullanmasıyla dünya çapında övgü alır.",
+    "synonyms": [
+      "cooking",
+      "gastronomy",
+      "culinary style"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "distinct",
+    "pos": "adj.",
+    "phonetic": "/dɪˈstɪŋkt/",
+    "level": "B2",
+    "meaning": "belirgin, farklı, kendine özgü",
+    "example": "Japanese cuisine has a distinct style that emphasizes fresh seasonal ingredients.",
+    "exampleTr": "Japon mutfağı taze mevsimlik malzemeleri öne çıkaran kendine özgü bir tarza sahiptir.",
+    "synonyms": [
+      "unique",
+      "separate",
+      "clear"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "protection",
+    "pos": "noun",
+    "phonetic": "/prəˈtek.ʃən/",
+    "level": "B1",
+    "meaning": "koruma, muhafaza (protection from)",
+    "example": "Antioxidants in fruits offer protection from cellular damage.",
+    "exampleTr": "Meyvelerdeki antioksidanlar hücresel hasara karşı koruma sağlar.",
+    "synonyms": [
+      "defense",
+      "shield",
+      "safeguard"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "prevent",
+    "pos": "verb",
+    "phonetic": "/prɪˈvent/",
+    "level": "B1",
+    "meaning": "önlemek, engel olmak",
+    "example": "Regular physical activity helps prevent heart diseases.",
+    "exampleTr": "Düzenli fiziksel aktivite kalp hastalıklarını önlemeye yardımcı olur.",
+    "synonyms": [
+      "stop",
+      "avoid",
+      "avert"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "provide",
+    "pos": "verb",
+    "phonetic": "/prəˈvaɪd/",
+    "level": "B1",
+    "meaning": "sağlamak, temin etmek (provide sb with sth)",
+    "example": "Community gardens provide local residents with fresh, healthy food.",
+    "exampleTr": "Topluluk bahçeleri yerel halka taze ve sağlıklı gıda sağlar.",
+    "synonyms": [
+      "supply",
+      "offer",
+      "give"
+    ],
+    "unit": "MTR1: Week 6"
+  },
+  {
+    "word": "immigrant",
+    "pos": "noun",
+    "phonetic": "/ˈɪm.ɪ.ɡrənt/",
+    "level": "B1",
+    "meaning": "göçmen (immigrate: göç etmek / immigration: göç)",
+    "example": "Millions of immigrants arrived in America looking for better economic opportunities.",
+    "exampleTr": "Milyonlarca göçmen daha iyi ekonomik fırsatlar arayışıyla Amerika'ya geldi.",
+    "synonyms": [
+      "migrant",
+      "newcomer",
+      "settler"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "citizen",
+    "pos": "noun",
+    "phonetic": "/ˈsɪt.ɪ.zən/",
+    "level": "B1",
+    "meaning": "vatandaş, yurttaş (citizenship: vatandaşlık)",
+    "example": "Applicants must pass a history and language test to apply for citizenship.",
+    "exampleTr": "Başvuru sahiplerinin vatandaşlığa başvurmak için tarih ve dil sınavını geçmeleri gerekir.",
+    "synonyms": [
+      "national",
+      "resident",
+      "inhabitant"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "unpredictable",
+    "pos": "adj.",
+    "phonetic": "/ˌʌn.prɪˈdɪk.tə.bəl/",
+    "level": "B2",
+    "meaning": "öngörülemez, tahmin edilemez",
+    "example": "Unpredictable economies often force people to migrate to other countries.",
+    "exampleTr": "Öngörülemeyen ekonomiler genellikle insanları başka ülkelere göç etmeye zorlar.",
+    "synonyms": [
+      "uncertain",
+      "erratic",
+      "changeable"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "alarming",
+    "pos": "adj.",
+    "phonetic": "/əˈlɑː.mɪŋ/",
+    "level": "B2",
+    "meaning": "endişe verici, korkutucu (at an alarming rate)",
+    "example": "Illegal border crossings were increasing at an alarming rate.",
+    "exampleTr": "Yasadışı sınır geçişleri endişe verici bir hızla artıyordu.",
+    "synonyms": [
+      "disturbing",
+      "worrying",
+      "frightening"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "benefit",
+    "pos": "verb",
+    "phonetic": "/ˈben.ɪ.fɪt/",
+    "level": "B1",
+    "meaning": "faydalanmak, yararlanmak (benefit from)",
+    "example": "Both host countries and newcomers can benefit from cultural exchange.",
+    "exampleTr": "Hem ev sahibi ülkeler hem de yeni gelenler kültürel etkileşimden faydalanabilir.",
+    "synonyms": [
+      "profit from",
+      "gain from",
+      "advantage"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "precaution",
+    "pos": "noun",
+    "phonetic": "/prɪˈkɔː.ʃən/",
+    "level": "B2",
+    "meaning": "önlem, tedbir (take precautions against)",
+    "example": "Governments must take necessary precautions against economic crises.",
+    "exampleTr": "Hükümetler ekonomik krizlere karşı gerekli önlemleri almalıdır.",
+    "synonyms": [
+      "safeguard",
+      "measure",
+      "protection"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "satisfactory",
+    "pos": "adj.",
+    "phonetic": "/ˌsæt.ɪsˈfæk.tər.i/",
+    "level": "B2",
+    "meaning": "tatmin edici, yeterli, doyurucu",
+    "example": "The committee failed to find a satisfactory solution to the housing shortage.",
+    "exampleTr": "Komite konut sıkıntısına tatmin edici bir çözüm bulamadı.",
+    "synonyms": [
+      "acceptable",
+      "adequate",
+      "sufficient"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "strict",
+    "pos": "adj.",
+    "phonetic": "/strɪkt/",
+    "level": "B1",
+    "meaning": "katı, sıkı, tavizsiz",
+    "example": "Many countries have introduced strict immigration laws in recent years.",
+    "exampleTr": "Birçok ülke son yıllarda katı göçmenlik yasaları yürürlüğe koydu.",
+    "synonyms": [
+      "stringent",
+      "rigorous",
+      "firm"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "compulsory",
+    "pos": "adj.",
+    "phonetic": "/kəmˈpʌl.sər.i/",
+    "level": "B2",
+    "meaning": "zorunlu, mecburi",
+    "example": "Primary and secondary education is compulsory in most modern nations.",
+    "exampleTr": "İlk ve ortaöğretim çoğu modern ülkede zorunludur.",
+    "synonyms": [
+      "mandatory",
+      "obligatory",
+      "required"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "charge",
+    "pos": "verb",
+    "phonetic": "/tʃɑːdʒ/",
+    "level": "B1",
+    "meaning": "ücret talep etmek, fiyat biçmek (charge sb money)",
+    "example": "Public universities in some countries do not charge students tuition fees.",
+    "exampleTr": "Bazı ülkelerdeki devlet üniversiteleri öğrencilerden öğrenim ücreti talep etmez.",
+    "synonyms": [
+      "bill",
+      "ask payment",
+      "fee"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "take advantage of",
+    "pos": "phr. v.",
+    "phonetic": "/teɪk ədˈvɑːn.tɪdʒ əv/",
+    "level": "B1",
+    "meaning": "faydalanmak, yararlanmak, değerlendirmek",
+    "example": "Working adults can take advantage of evening and online university programs.",
+    "exampleTr": "Çalışan yetişkinler akşam ve çevrimiçi üniversite programlarından faydalanabilirler.",
+    "synonyms": [
+      "make use of",
+      "utilize",
+      "capitalize on"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "combine",
+    "pos": "verb",
+    "phonetic": "/kəmˈbaɪn/",
+    "level": "B1",
+    "meaning": "birleştirmek, harmanlamak (combine A with B)",
+    "example": "Distance learning allows students to combine full-time work with study.",
+    "exampleTr": "Uzaktan eğitim, öğrencilerin tam zamanlı işi eğitimle birleştirmesine olanak tanır.",
+    "synonyms": [
+      "merge",
+      "integrate",
+      "unite"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "tuition",
+    "pos": "noun",
+    "phonetic": "/tʃuːˈɪʃ.ən/",
+    "level": "B2",
+    "meaning": "öğrenim ücreti, okul harcı, özel ders",
+    "example": "Rising university tuition makes scholarships essential for low-income students.",
+    "exampleTr": "Artan üniversite öğrenim ücretleri düşük gelirli öğrenciler için bursları zorunlu kılıyor.",
+    "synonyms": [
+      "fees",
+      "instruction",
+      "schooling cost"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "enrollment",
+    "pos": "noun",
+    "phonetic": "/ɪnˈrəʊl.mənt/",
+    "level": "B2",
+    "meaning": "kayıt, okula/kursa kaydolma",
+    "example": "Open universities have significantly increased higher education enrollment.",
+    "exampleTr": "Açık üniversiteler yükseköğretime kayıt oranını önemli ölçüde artırmıştır.",
+    "synonyms": [
+      "registration",
+      "admission",
+      "matriculation"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "achieve",
+    "pos": "verb",
+    "phonetic": "/əˈtʃiːv/",
+    "level": "B1",
+    "meaning": "başarmak, elde etmek, ulaşmak (achieve goals)",
+    "example": "Online platforms help learners achieve their educational goals at their own pace.",
+    "exampleTr": "Çevrimiçi platformlar öğrencilerin eğitim hedeflerine kendi hızlarında ulaşmalarına yardımcı olur.",
+    "synonyms": [
+      "accomplish",
+      "attain",
+      "reach"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "ancient",
+    "pos": "adj.",
+    "phonetic": "/ˈeɪn.ʃənt/",
+    "level": "B1",
+    "meaning": "antik, eski çağlara ait, kadim",
+    "example": "The idea of artificial beings dates back to ancient civilizations like Greece and Egypt.",
+    "exampleTr": "Yapay varlıklar fikri Yunanistan ve Mısır gibi antik uygarlıklara kadar uzanır.",
+    "synonyms": [
+      "archaic",
+      "antique",
+      "prehistoric"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "link",
+    "pos": "noun",
+    "phonetic": "/lɪŋk/",
+    "level": "B1",
+    "meaning": "bağlantı, ilişki, bağ (a link between A and B)",
+    "example": "Researchers study the link between human intelligence and machine learning.",
+    "exampleTr": "Araştırmacılar insan zekası ile makine öğrenimi arasındaki bağlantıyı inceliyor.",
+    "synonyms": [
+      "connection",
+      "relationship",
+      "bond"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "founder",
+    "pos": "noun",
+    "phonetic": "/ˈfaʊn.dər/",
+    "level": "B2",
+    "meaning": "kurucu, tesis eden",
+    "example": "John McCarthy is widely recognized as one of the founders of artificial intelligence.",
+    "exampleTr": "John McCarthy yaygın olarak yapay zekanın kurucularından biri olarak kabul edilir.",
+    "synonyms": [
+      "creator",
+      "originator",
+      "pioneer"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "stand for",
+    "pos": "phr. v.",
+    "phonetic": "/stænd fɔːr/",
+    "level": "B1",
+    "meaning": "anlamına gelmek, kısaltması olmak, temsil etmek",
+    "example": "In computer science, the letters AI stand for Artificial Intelligence.",
+    "exampleTr": "Bilgisayar biliminde AI harfleri Yapay Zeka anlamına gelir.",
+    "synonyms": [
+      "represent",
+      "mean",
+      "signify"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "serve as",
+    "pos": "phr. v.",
+    "phonetic": "/sɜːv æz/",
+    "level": "B2",
+    "meaning": "olarak hizmet etmek, görevi görmek",
+    "example": "Smart virtual assistants serve as helpful tools in everyday life.",
+    "exampleTr": "Akıllı sanal asistanlar günlük yaşamda faydalı araçlar olarak hizmet eder.",
+    "synonyms": [
+      "act as",
+      "function as",
+      "work as"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "breakthrough",
+    "pos": "noun",
+    "phonetic": "/ˈbreɪk.θruː/",
+    "level": "B2",
+    "meaning": "çığır açan buluş, büyük ilerleme, atılım",
+    "example": "Deep learning led to a major breakthrough in image and speech recognition.",
+    "exampleTr": "Derin öğrenme, görüntü ve konuşma tanımada büyük bir atılıma yol açtı.",
+    "synonyms": [
+      "advancement",
+      "leap",
+      "discovery"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "educate",
+    "pos": "verb",
+    "phonetic": "/ˈedʒ.u.keɪt/",
+    "level": "B1",
+    "meaning": "eğitmek, öğretmek (education: eğitim)",
+    "example": "Some parents prefer to educate their children at home rather than in public schools.",
+    "exampleTr": "Bazı ebeveynler çocuklarını devlet okulları yerine evde eğitmeyi tercih eder.",
+    "synonyms": [
+      "teach",
+      "instruct",
+      "train"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "satisfaction",
+    "pos": "noun",
+    "phonetic": "/ˌsæt.ɪsˈfæk.ʃən/",
+    "level": "B2",
+    "meaning": "memnuniyet, tatmin (zıt: dissatisfaction: memnuniyetsizlik)",
+    "example": "Dissatisfaction with overcrowded classrooms has led to a rise in home schooling.",
+    "exampleTr": "Aşırı kalabalık sınıflardan duyulan memnuniyetsizlik evde eğitimde artışa yol açtı.",
+    "synonyms": [
+      "contentment",
+      "fulfillment",
+      "pleasure"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "bullying",
+    "pos": "noun",
+    "phonetic": "/ˈbʊl.i.ɪŋ/",
+    "level": "B2",
+    "meaning": "zorbalık, akran zorbalığı",
+    "example": "Protecting children from school bullying is one reason families choose home schooling.",
+    "exampleTr": "Çocukları okul zorbalığından korumak ailelerin evde eğitimi seçme nedenlerinden biridir.",
+    "synonyms": [
+      "harassment",
+      "intimidation",
+      "abuse"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "obsolete",
+    "pos": "adj.",
+    "phonetic": "/ˌɒb.səlˈiːt/",
+    "level": "C1",
+    "meaning": "modası geçmiş, kullanım dışı kalmış, eskimiş",
+    "example": "Rapid technological change can quickly make traditional teaching methods obsolete.",
+    "exampleTr": "Hızlı teknolojik değişim geleneksel öğretim yöntemlerini hızla eskimiş hale getirebilir.",
+    "synonyms": [
+      "outdated",
+      "outmoded",
+      "archaic"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "confidence",
+    "pos": "noun",
+    "phonetic": "/ˈkɒn.fɪ.dəns/",
+    "level": "B1",
+    "meaning": "özgüven, güven (self-confidence)",
+    "example": "Personalized learning helps students develop their self-confidence.",
+    "exampleTr": "Kişiselleştirilmiş öğrenme öğrencilerin özgüvenlerini geliştirmelerine yardımcı olur.",
+    "synonyms": [
+      "self-assurance",
+      "self-belief",
+      "poise"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "eliminate",
+    "pos": "verb",
+    "phonetic": "/ɪˈlɪm.ɪ.neɪt/",
+    "level": "B2",
+    "meaning": "ortadan kaldırmak, elemek, gidermek",
+    "example": "Home schooling can eliminate the stress of long daily commutes to school.",
+    "exampleTr": "Evde eğitim okula gidip gelmenin yarattığı günlük uzun yolculuk stresini ortadan kaldırabilir.",
+    "synonyms": [
+      "remove",
+      "eradicate",
+      "get rid of"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "aspect",
+    "pos": "noun",
+    "phonetic": "/ˈæs.pekt/",
+    "level": "B2",
+    "meaning": "yön, açı, taraf (negative aspects of)",
+    "example": "Parents must weigh both the positive and negative aspects of home schooling.",
+    "exampleTr": "Ebeveynler evde eğitimin hem olumlu hem de olumsuz yönlerini tartmalıdır.",
+    "synonyms": [
+      "facet",
+      "feature",
+      "dimension"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "each other",
+    "pos": "pron.",
+    "phonetic": "/ˌiːtʃ ˈʌð.ər/",
+    "level": "A2",
+    "meaning": "birbirini, birbirine (one another)",
+    "example": "Don and Sue loved each other throughout their entire lives.",
+    "exampleTr": "Don ve Sue tüm hayatları boyunca birbirlerini sevdiler.",
+    "synonyms": [
+      "one another",
+      "mutually"
+    ],
+    "unit": "MTR1: Week 7"
+  },
+  {
+    "word": "cosy",
+    "pos": "adj.",
+    "phonetic": "/ˈkəʊ.zi/",
+    "level": "B1",
+    "meaning": "rahat, sıcak, samimi",
+    "example": "The house feels warm and cosy.",
+    "exampleTr": "Ev sıcak ve samimi hissettiriyor.",
+    "synonyms": [
+      "comfortable",
+      "snug",
+      "welcoming"
+    ],
+    "unit": "MTR1: Week 7"
+  }
+]
